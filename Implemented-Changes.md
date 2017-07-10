@@ -23,3 +23,8 @@ Please document changes that have been made here. Include the value you changed 
   
 ### Structures
   
+* Cysts don't spread infestation as far (makes it easier for map makers)
+
+### Commander Abilities
+
+* Cooldown on Contamination has been increased
