@@ -16,6 +16,11 @@ Please document changes that have been made here. Include the value you changed 
 ### Team
   
 ### Classes
+
+#### Onos
+
+* Bone shield has no energy cost to sustain, but you can't regenerate energy while active
+* Bone shield blocks 95% of damage (up from 80% block)
   
 ### Structures
   
