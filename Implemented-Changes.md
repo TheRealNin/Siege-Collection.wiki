@@ -1,18 +1,18 @@
 Please document changes that have been made here. Include the value you changed it from if applicable.
 
 # **Marines**
-## * Team
+### Team
   
-* Classes
+### Classes
   
-* Weapons
+### Weapons
+
+### Structures
   
-* Structures
+# **Aliens**
+### Team
   
-**Aliens**
-* Team
+### Classes
   
-* Classes
-  
-* Structures
+### Structures
   
