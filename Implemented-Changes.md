@@ -9,6 +9,8 @@ Please document changes that have been made here. Include the value you changed 
 
 ### Structures
   
+### Commander Abilities
+  
 # **Aliens**
 ### Team
   
