@@ -1,7 +1,7 @@
 Please document changes that have been made here. Include the value you changed it from if applicable.
 
-**Marines**
-* Team
+# **Marines**
+## * Team
   
 * Classes
   
