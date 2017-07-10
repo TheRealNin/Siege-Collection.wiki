@@ -10,5 +10,4 @@
 
 -'Bidding' on next map?
 
-* Spider Gorge
 * Bots that can play siege?
