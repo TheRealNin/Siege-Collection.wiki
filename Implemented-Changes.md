@@ -4,6 +4,9 @@ Please document changes that have been made here. Include the value you changed 
 ### Team
   
 ### Classes
+**Jetpack**
+  
+**Exo**
   
 ### Weapons
 
