@@ -5,14 +5,21 @@ Please document changes that have been made here. Include the value you changed 
   
 ### Classes
 
+* Exos are now using the Modular Exos mod
+
 ### Weapons
 
 ### Structures
+
+* Hades Device
+    - New marine structure. Commander-placed mini nuke. Harms friends and foes!
   
 ### Commander Abilities
   
 # **Aliens**
 ### Team
+
+* All aliens can now view their third person camera by pressing R (reload)
   
 ### Classes
 
@@ -22,6 +29,7 @@ Please document changes that have been made here. Include the value you changed 
   
 ### Structures
   
+* Whips are now smarter and cause knockback
 * Cysts don't spread infestation as far (makes it easier for map makers)
 
 ### Commander Abilities
