@@ -5,8 +5,6 @@ Please document changes that have been made here. Include the value you changed 
   
 ### Classes
 
-* Exos are now using the Modular Exos mod
-
 ### Weapons
 
 ### Structures
