@@ -5,12 +5,13 @@ Please document changes that have been made here. Include the value you changed 
   
 ### Classes
 
+* Jetpacks have 25% extra fuel and regen
+
 ### Weapons
 
 ### Structures
 
-* Hades Device
-    - New marine structure. Commander-placed mini nuke. Harms friends and foes!
+* Armories regenerate armor
   
 ### Commander Abilities
   
@@ -18,13 +19,22 @@ Please document changes that have been made here. Include the value you changed 
 ### Team
 
 * All aliens can now view their third person camera by pressing R (reload)
-  
+* Clogs can be "digested" faster (to prevent trolling)
+
 ### Classes
 
+* All aliens have +25% HP and armor
+* All aliens evolve at the speed of being misted
 * Onos
+    - An extra +25% HP and armor on top of previous buff
     - Bone shield has no energy cost to sustain, but you can't regenerate energy while active
     - Bone shield blocks 95% of damage (up from 80% block)
-  
+    - Charging reduces incoming damage by 30% once at full speed
+* Gorge
+    - Can now walk on walls
+* Fade
+    - Fade now has acid rocket (replaces stab)
+
 ### Structures
   
 * Whips are now smarter and cause knockback
