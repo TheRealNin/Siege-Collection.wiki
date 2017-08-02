@@ -1,1 +1,1 @@
-Welcome to the Siege-Collection wiki!
+Welcome to the Siege-Collection wiki! We're still setting some things up, but you might want to see the [Implemented Changes](https://github.com/TheRealNin/Siege-Collection/wiki/Implemented-Changes) while we're setting things up.
