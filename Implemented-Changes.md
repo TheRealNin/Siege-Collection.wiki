@@ -40,7 +40,15 @@ Please document changes that have been made here. Include the value you changed 
   
 * Whips are now smarter and cause knockback
 * Cysts don't spread infestation as far (makes it easier for map makers)
+* Crags now heal 50% faster (and have a higher max heal accordingly)
 
 ### Commander Abilities
 
 * Cooldown on Contamination has been increased
+
+
+# **Other Mods**
+
+### Creepier Atmosphere
+
+* Rooms start dark, and when they lose power, have only minimal lighting.
