@@ -40,7 +40,7 @@ Please document changes that have been made here. Include the value you changed 
   
 * Whips are now smarter and cause knockback
 * Cysts don't spread infestation as far (makes it easier for map makers)
-* Crags now heal 50% faster (and have a higher max heal accordingly)
+* Crags now heal 50% faster (and have a higher max heal accordingly). You can still only be healed by 1 crag at a time, and crags can only heal 3 targets every 2 seconds (this is as it is in vanilla)
 
 ### Commander Abilities
 
