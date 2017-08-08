@@ -44,7 +44,7 @@ Please document changes that have been made here. Include the value you changed 
 
 ### Commander Abilities
 
-* Cooldown on Contamination has been increased
+* Cooldown on Contamination has been increased to 60 seconds, but also lasts 60 seconds. This lets you create forward bases and help in occasional pushes without the marines having to face the constant threat of shifting eggs behind their lines.
 
 
 # **Other Mods**
