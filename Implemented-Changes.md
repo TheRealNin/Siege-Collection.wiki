@@ -9,11 +9,15 @@ Please document changes that have been made here. Include the value you changed 
 
 ### Weapons
 
+* Unchanged from vanilla.
+
 ### Structures
 
 * Armories regenerate armor
   
 ### Commander Abilities
+
+* ARCs and MACs can now be "scuttled" (recycled but give no res back). This makes it much easier to free up supply when you're running low.
   
 # **Aliens**
 ### Team
