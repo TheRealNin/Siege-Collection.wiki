@@ -14,6 +14,7 @@ Please document changes that have been made here. Include the value you changed 
 ### Structures
 
 * Armories regenerate armor
+* Phase gates now have two "channels": red and blue
   
 ### Commander Abilities
 
