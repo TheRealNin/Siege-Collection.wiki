@@ -15,10 +15,13 @@ Please document changes that have been made here. Include the value you changed 
 
 * Armories regenerate armor
 * Phase gates now have two "channels": red and blue
+* Observatories now detect in a cylinder instead of a sphere
   
 ### Commander Abilities
 
 * ARCs and MACs can now be "scuttled" (recycled but give no res back). This makes it much easier to free up supply when you're running low.
+* Scan now detects in a cylinder instead of a sphere
+* ARCs now can fire at anything withing a cylinder inside it's range instead of a sphere
   
 # **Aliens**
 ### Team
@@ -45,7 +48,9 @@ Please document changes that have been made here. Include the value you changed 
   
 * Whips are now smarter and cause knockback
 * Cysts don't spread infestation as far (makes it easier for map makers)
-* Crags now heal 50% faster (and have a higher max heal accordingly). You can still only be healed by 1 crag at a time, and crags can only heal 3 targets every 2 seconds (this is as it is in vanilla)
+* Crags no longer heal when off infestation
+* Crag healing now "ramps up" the longer it's been since you've taken damage. Starting at 50% heal rate the moment you take damage, it maxes out 7 seconds later at 200% heal rate. 
+* You can still only be healed by 1 crag at a time, and crags can only heal 3 targets every 2 seconds (this is as it is in vanilla)
 
 ### Commander Abilities
 
