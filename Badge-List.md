@@ -195,3 +195,31 @@
 ![](https://i.imgur.com/aIvoXa6.png) Iceland (IS, 2000)
 
 ![](https://i.imgur.com/APyojkA.png) Italy (IT, 2000)
+
+![](https://i.imgur.com/WQqbDus.png) Jersey (JE, 2000)
+
+![](https://i.imgur.com/qsSF4pG.png) Jamaica (JM, 2000)
+
+![](https://i.imgur.com/o4zAuGO.png) Jordan (JO, 2000)
+
+![](https://i.imgur.com/qKqBann.png) Japan (JP, 2000)
+
+![](https://i.imgur.com/IfWmTjb.png) Kenya (KE, 2000)
+
+![](https://i.imgur.com/jFb9JSg.png) Kyrgyzstan (KG, 2000)
+
+![](https://i.imgur.com/nnuYq5S.png) Cambodia (KH, 2000)
+
+![](https://i.imgur.com/SZJLnWa.png) Kiribati (KI, 2000)
+
+![](https://i.imgur.com/CBNZIjs.png) Comoros (KM, 2000)
+
+![](https://i.imgur.com/eX2wFhU.png) Democratic People's Republic of Korea (KN, 2000)
+
+![](https://i.imgur.com/aw8gtcL.png) Korea (KR, 2000)
+
+![](https://i.imgur.com/uiVBAse.png) Kuwait (KW, 2000)
+
+![](https://i.imgur.com/lLr5KCA.png) Cayman Islands (KY, 2000)
+
+![](https://i.imgur.com/PEUSh4R.png) Kazakhstan (KZ, 2000)
