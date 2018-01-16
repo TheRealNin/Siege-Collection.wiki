@@ -245,3 +245,41 @@
 ![](https://i.imgur.com/R1MaKwC.png) Latvia (LV, 2000)
 
 ![](https://i.imgur.com/5ZGmqdL.png) Libya (LY, 2000)
+
+![](https://i.imgur.com/w0xJ0aa.png) Morocco (MA, 2000)
+
+![](https://i.imgur.com/nq9lKsA.png) Monaco (MC, 2000)
+
+![](https://i.imgur.com/rsKk5gD.png) Moldova (MD, 2000)
+
+![](https://i.imgur.com/9uMfWdu.png) Madagascar (MG, 2000)
+
+![](https://i.imgur.com/jbyrK5X.png) Marshall Islands (MH, 2000)
+
+![](https://i.imgur.com/RE8STEf.png) Republic of Macedonia (MK, 2000)
+
+![](https://i.imgur.com/XP09j8Q.png) Mali (ML, 2000)
+
+![](https://i.imgur.com/qRAQ8F6.png) Myanmar (MM, 2000)
+
+![](https://i.imgur.com/Vt3H70E.png) Mongolia (MN, 2000)
+
+![](https://i.imgur.com/ORN1bCp.png) Macao (MO, 2000)
+
+![](https://i.imgur.com/6bP7LxP.png) Mauritania (MR, 2000)
+
+![](https://i.imgur.com/6bP7LxP.png) Montserrat (MS, 2000)
+
+![](https://i.imgur.com/ThFNbfu.png) Malta (MT, 2000)
+
+![](https://i.imgur.com/PzkXRON.png) Mauritius (MU, 2000)
+
+![](https://i.imgur.com/KGHD6ny.png) Maldives (MV, 2000)
+
+![](https://i.imgur.com/u54wQa9.png) Malawi (MW, 2000)
+
+![](https://i.imgur.com/j3KHTWg.png) Mexico (MX, 2000)
+
+![](https://i.imgur.com/YsA8Uv2.png) Malaysia (MY, 2000)
+
+![](https://i.imgur.com/6fmRONJ.png) Mozambique (MZ, 2000)
