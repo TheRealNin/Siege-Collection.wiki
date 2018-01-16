@@ -104,3 +104,28 @@
 
 ![](https://i.imgur.com/9T4hOoG.png) Czech Republic (CZ, 2000)
 
+![](https://i.imgur.com/EdxCPd3.png) Germany (DE, 2000)
+
+![](https://i.imgur.com/7nS86ge.png) Djibouti (DJ, 2000)
+
+![](https://i.imgur.com/UZudDws.png) Denmark (DK, 2000)
+
+![](https://i.imgur.com/7wnYB9L.png) Dominica (DM, 2000)
+
+![](https://i.imgur.com/HLd18VZ.png) Dominican Republic (DO, 2000)
+
+![](https://i.imgur.com/cU9dZ4H.png) Algeria (DZ, 2000)
+
+![](https://i.imgur.com/m9YHUEC.png) Ecuador (EC, 2000)
+
+![](https://i.imgur.com/ykgaKRT.png) Estonia (EE, 2000)
+
+![](https://i.imgur.com/V5iJinN.png) Egypt (EG, 2000)
+
+![](https://i.imgur.com/aLPzwVl.png) England (EN, 2000)
+
+![](https://i.imgur.com/W83u8au.png) Eritrea (ER, 2000)
+
+![](https://i.imgur.com/spblT4Q.png) Spain (ES, 2000)
+
+![](https://i.imgur.com/yOhQ4vN.png) Ethiopia (ET, 2000)
