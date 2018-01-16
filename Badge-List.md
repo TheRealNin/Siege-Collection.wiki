@@ -268,7 +268,7 @@
 
 ![](https://i.imgur.com/6bP7LxP.png) Mauritania (MR, 2000)
 
-![](https://i.imgur.com/6bP7LxP.png) Montserrat (MS, 2000)
+![](https://i.imgur.com/Oi9PXg4.png) Montserrat (MS, 2000)
 
 ![](https://i.imgur.com/ThFNbfu.png) Malta (MT, 2000)
 
