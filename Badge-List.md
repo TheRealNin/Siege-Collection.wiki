@@ -129,3 +129,44 @@
 ![](https://i.imgur.com/spblT4Q.png) Spain (ES, 2000)
 
 ![](https://i.imgur.com/yOhQ4vN.png) Ethiopia (ET, 2000)
+
+![](https://i.imgur.com/xK67Wcp.png) European Union (EU, 2000)
+
+![](https://i.imgur.com/YJMrZrw.png) Finland (FI, 2000)
+
+![](https://i.imgur.com/N0a51Zp.png) Fiji (FJ, 2000)
+
+![](https://i.imgur.com/RAjJJ79.png) Federated States of Micronesia (FM, 2000)
+
+![](https://i.imgur.com/BIcEsTB.png) Faroe Islands (FO, 2000)
+
+![](https://i.imgur.com/ihNkpzX.png) France (FR, 2000)
+
+![](https://i.imgur.com/ro3r3sp.png) Gabon (GA, 2000)
+
+![](https://i.imgur.com/CcXTbEi.png) United Kingdom (GB, 2000)
+
+![](https://i.imgur.com/QH0VWHH.png) Grenada (GD, 2000)
+
+![](https://i.imgur.com/l9xDiHP.png) Georgia (GE, 2000)
+
+![](https://i.imgur.com/Tga1Jyf.png) Ghana (GH, 2000)
+
+![](https://i.imgur.com/stwRWnX.png) Gibraltar (GI, 2000)
+
+![](https://i.imgur.com/eYpk2wY.png) Gambia (GM, 2000)
+
+![](https://i.imgur.com/lIS2PlA.png) Guinea (GN, 2000)
+
+![](https://i.imgur.com/s9Cxcy3.png) Equatorial Guinea (GQ, 2000)
+
+![](https://i.imgur.com/kSf2gOe.png) Greece (GR, 2000)
+
+![](https://i.imgur.com/W9zWeUp.png) Guatemala (GT, 2000)
+
+![](https://i.imgur.com/x4q1Ija.png) Guam (GU, 2000)
+
+![](https://i.imgur.com/9ESxijx.png) Guinea-Bissau (GW, 2000)
+
+![](https://i.imgur.com/4D6UjDM.png) Guyana (GY, 2000)
+
