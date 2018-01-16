@@ -194,4 +194,4 @@
 
 ![](https://i.imgur.com/aIvoXa6.png) Iceland (IS, 2000)
 
-![](https://i.imgur.com/aIvoXa6.png) Italy (IT, 2000)
+![](https://i.imgur.com/APyojkA.png) Italy (IT, 2000)
