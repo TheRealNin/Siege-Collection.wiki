@@ -283,3 +283,49 @@
 ![](https://i.imgur.com/YsA8Uv2.png) Malaysia (MY, 2000)
 
 ![](https://i.imgur.com/6fmRONJ.png) Mozambique (MZ, 2000)
+
+![](https://i.imgur.com/Vml8iRO.png) Namibia (NA, 2000)
+
+![](https://i.imgur.com/G96Az8b.png) NATO (NATO, 2000)
+
+![](https://i.imgur.com/GquVGba.png) Niger (NE, 2000)
+
+![](https://i.imgur.com/Lf6kXWn.png) Nigeria (NG, 2000)
+
+![](https://i.imgur.com/Lf6kXWn.png) Nicaragua (NI, 2000)
+
+![](https://i.imgur.com/93Kt57B.png) Netherlands (NL, 2000)
+
+![](https://i.imgur.com/B3xS0Hu.png) Norway (NO, 2000)
+
+![](https://i.imgur.com/NAdVg8Q.png) Nepal (NP, 2000)
+
+![](https://i.imgur.com/dkTUfax.png) Nauru (NR, 2000)
+
+![](https://i.imgur.com/t0R0c9d.png) Saint Kitts and Nevis (NV, 2000)
+
+![](https://i.imgur.com/XaOtdgj.png) New Zealand (NZ, 2000)
+
+![](https://i.imgur.com/tJY8035.png) Oman (OM, 2000)
+
+![](https://i.imgur.com/jeWRhLC.png) OPEC (OPEC, 2000)
+
+![](https://i.imgur.com/9swcaHO.png) Panama (PA, 2000)
+
+![](https://i.imgur.com/M5vMD8v.png) Peru (PE, 2000)
+
+![](https://i.imgur.com/OpQ9EMP.png) Papua New Guinea (PG, 2000)
+
+![](https://i.imgur.com/IKzeEPD.png) Philippines (PH, 2000)
+
+![](https://i.imgur.com/IlCoHSJ.png) Pakistan (PK, 2000)
+
+![](https://i.imgur.com/CctZh1Z.png) Poland (PL, 2000)
+
+![](https://i.imgur.com/srBrXZI.png) Puerto Rico (PR, 2000)
+
+![](https://i.imgur.com/yKWx4gu.png) Portugal (PT, 2000)
+
+![](https://i.imgur.com/tALQj4w.png) Palau (PW, 2000)
+
+![](https://i.imgur.com/TDrdIEy.png) Paraguay (PY, 2000)
