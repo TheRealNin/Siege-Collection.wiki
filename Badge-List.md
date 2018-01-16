@@ -223,3 +223,25 @@
 ![](https://i.imgur.com/lLr5KCA.png) Cayman Islands (KY, 2000)
 
 ![](https://i.imgur.com/PEUSh4R.png) Kazakhstan (KZ, 2000)
+
+![](https://i.imgur.com/0j4YS3G.png) Laos (LA, 2000)
+
+![](https://i.imgur.com/LGkN7qO.png) Lebanon (LB, 2000)
+
+![](https://i.imgur.com/diV1jbm.png) Saint Lucia (LC, 2000)
+
+![](https://i.imgur.com/ef1jIxY.png) Liechtenstein (LI, 2000)
+
+![](https://i.imgur.com/GvuWzmK.png) Sri Lanka (LK, 2000)
+
+![](https://i.imgur.com/leMZ6Ca.png) Liberia (LR, 2000)
+
+![](https://i.imgur.com/xf5f4Ul.png) Lesotho (LS, 2000)
+
+![](https://i.imgur.com/ynejZVZ.png) Lithuania (LT, 2000)
+
+![](https://i.imgur.com/AFRWIwj.png) Luxembourg (LU, 2000)
+
+![](https://i.imgur.com/R1MaKwC.png) Latvia (LV, 2000)
+
+![](https://i.imgur.com/5ZGmqdL.png) Libya (LY, 2000)
