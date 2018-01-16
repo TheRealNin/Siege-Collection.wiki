@@ -71,3 +71,36 @@
 ![](https://i.imgur.com/3p5zCrU.png) Belarus (BY, 2000)
 
 ![](https://i.imgur.com/Qer6Nh5.png) Belize (BZ, 2000)
+
+![](https://i.imgur.com/ICpdQmQ.png) Canada (CA, 2000)
+
+![](https://i.imgur.com/0Gq7GgN.png) Democratic Republic of the Congo (CD, 2000)
+
+![](https://i.imgur.com/1fGVkA0.png) Central African Republic (CF, 2000)
+
+![](https://i.imgur.com/vBmcGTA.png) Republic of the Congo (CG, 2000)
+
+![](https://i.imgur.com/96VIVIk.png) Switzerland (CH, 2000)
+
+![](https://i.imgur.com/K24465O.png) Côte d'Ivoire (CI, 2000)
+
+![](https://i.imgur.com/Yhro6jx.png) Cook Islands (CK, 2000)
+
+![](https://i.imgur.com/vUdeaHj.png) Chile (CL, 2000)
+
+![](https://i.imgur.com/FeasB1Y.png) Cameroon (CM, 2000)
+
+![](https://i.imgur.com/aaX9FVC.png) China (CN, 2000)
+
+![](https://i.imgur.com/5e169fC.png) Colombia (CO, 2000)
+
+![](https://i.imgur.com/CEk7FkX.png) Costa Rica (CR, 2000)
+
+![](https://i.imgur.com/CEk7FkX.png) Cuba (CU, 2000)
+
+![](https://i.imgur.com/lzOBpNE.png) Cape Verde (CV, 2000)
+
+![](https://i.imgur.com/Jhm5Idb.png) Cyprus (CY, 2000)
+
+![](https://i.imgur.com/9T4hOoG.png) Czech Republic (CZ, 2000)
+
