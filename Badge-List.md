@@ -75,13 +75,13 @@
 
 ![](https://i.imgur.com/ysU1twG.png) Crown (crown, 5000)
 
-![](https://i.imgur.com/mbkc3p3.png) Dark NS2 Eye (darkeye1, 5000)
+![](https://i.imgur.com/mbkc3p3.png) Dark NS1 Eye (darkeye1, 5000)
 
 ![](https://i.imgur.com/7B8zRST.png) Delux (delux, 2000)
 
 ![](https://i.imgur.com/jQjNJnv.png) Developer (dev, 500,000)
 
-![](https://i.imgur.com/o30Fv4h.png) Ugandan Knuckles (de_wae
+![](https://i.imgur.com/t7gRFGT.png) Ugandan Knuckles (de_wae, 5000)
 
 ![](https://i.imgur.com/ObDq5Hf.png) Retired Developer (dev_retired, 500,000)
 
@@ -115,7 +115,7 @@
 
 ![](https://i.imgur.com/BLyQxi7.png) Doge3 (doge3, 2000)
 
-![](https://i.imgur.com/yxGrdwm.png) Down Arrow / Blue V (down, 5000)
+![](https://i.imgur.com/yxGrdwm.png) Down Arrow (down, 5000)
 
 ![](https://i.imgur.com/cyoAZ3Q.png) Dracula (dracula, 5000)
 
@@ -165,7 +165,7 @@
 
 ![](https://i.imgur.com/ooJFwvw.png) Transparent Gariom (gariom, 2000)
 
-![](https://i.imgur.com/HzIf6oQ.png) Black Background Gariom (gariom2, 2000)
+![](https://i.imgur.com/HzIf6oQ.png) Black Gariom (gariom2, 2000)
 
 ![](https://i.imgur.com/DEMMhn9.png) Geisha Girl (geisha, 2000)
 
@@ -203,11 +203,97 @@
 
 ![](https://i.imgur.com/dWSWk0P.png) Jason (jason, 2000)
 
-![](https://i.imgur.com/bxwbpQe.png) Grenade Launcher (jons_nightmare, 5000)
+![](https://i.imgur.com/FllcWt5.png) Grenade Launcher (jons_nightmare, 5000)
 
 ![](https://i.imgur.com/kkBnE7K.png) Kappa (kappa1, 10,000)
 
 ![](https://i.imgur.com/hv53Vhg.png) Ken (ken, 2000)
+
+![](https://i.imgur.com/yvjE3pd.png) kK_G (kK_G, 2000)
+
+![](https://i.imgur.com/CedQEAj.png) Shovel Knight (knight, 5000)
+
+![](https://i.imgur.com/9lDHv0L.png) Ni! (knightswhosayni, 5000)
+
+![](https://i.imgur.com/kxkyyDr.png) Lemon (lemon, 5000)
+
+![](https://i.imgur.com/HFrbwaF.png) LuckyFuckers Badge (lfbadge, 5000)
+
+![](https://i.imgur.com/rZGZXNG.png) ENSL LuckyFuckers Team (lfteam, 10,000)
+
+![](https://i.imgur.com/5oHoRos.png) Rorschach (linconnu, 2000)
+
+![](https://i.imgur.com/doyVrhw.png) Lisa (lisa, 2000)
+
+![](https://i.imgur.com/OTQInzE.png) Maptester (maptester, 500,000)
+
+![](https://i.imgur.com/GQ3z9hW.png) Marine (marine, 5000)
+
+![](https://i.imgur.com/O2LiDBN.png) Mario (mario, 10,000)
+
+![](https://i.imgur.com/tlegrC2.png) Mario Mushroom (mario1, 5000)
+
+![](https://i.imgur.com/9JvjdxF.png) Marvin the Martian (marvin1, 2000)
+
+![](https://i.imgur.com/Yz2bdUs.png) Mimic (mimic, 2000)
+
+![](https://i.imgur.com/19k8fJC.png) Mod (mod, 50,000)
+
+![](https://i.imgur.com/y44TFxf.png) Mouse (mouse, 5000)
+
+![](https://i.imgur.com/oMIcgCb.png) Right Arrow (next, 5000)
+
+![](https://i.imgur.com/sjV5LBM.png) Nos Armory (nos_armory, 2000)
+
+![](https://i.imgur.com/1UfvK8n.png) Nos Command (nos_command, 2000)
+
+![](https://i.imgur.com/mKCMnLm.png) Nos Hive (nos_minihive, 2000)
+
+![](https://i.imgur.com/U79r1j9.png) Nos Mine (nos_minimine, 2000)
+
+![](https://i.imgur.com/J7yK1Bp.png) Nos Offence Chamber (nos_minioc, 2000)
+
+![](https://i.imgur.com/7y7Orbi.png) Nos Pirate (nos_pirate, 2000)
+
+![](https://i.imgur.com/rqYAOUD.png) Nos SystemOp Blue (nos_sysopblue, 10,000)
+
+![](https://i.imgur.com/uW8RHGX.png) Nos SystemOp Green (nos_sysopgreen, 10,000)
+
+![](https://i.imgur.com/TmQg0ZR.png) Nos SystemOp Red (nos_sysopred, 10,000)
+
+![](https://i.imgur.com/nIEdQis.png) Nos SystemOp Yellow (nos_sysopyellow, 10,000)
+
+![](https://i.imgur.com/cXL8YJC.png) NS2 Logo (ns clawmarks, 10,000)
+
+![](https://i.imgur.com/LpBkuzh.png) NS1 Playtester (ns1_playtester, 200,000)
+
+![](https://i.imgur.com/QWznUGy.png) Alt NS2 Logo (ns2, 10,000)
+
+![](https://i.imgur.com/6wjt2xm.png) NS2 Learn (ns2learn, 10,000)
+
+![](https://i.imgur.com/fJy29gI.png) NS2 Player (NS2PL, 10,000)
+
+![](https://i.imgur.com/gflSE3B.png) NS1 Eye (nseye, 5000)
+
+![](https://i.imgur.com/twOSKfe.png) NS1 Eye Large (nseyebig, 5000)
+
+![](https://i.imgur.com/qI3pQYy.png) NS Icon (ns_icon, 5000)
+
+![](https://i.imgur.com/Wa4tpZC.png) Nuke (nuke, 5000)
+
+![](https://i.imgur.com/MVUmEMZ.png) Nyan Cat (nyancat, 2000)
+
+![](https://i.imgur.com/F4tgLx5.png) Patrick (patrick, 2000)
+
+![](https://i.imgur.com/FLmETsu.png) PAX 2012 (pax2012, 200,000)
+
+![](https://i.imgur.com/2HnTf7u.png) Racist Cartoon Freg (pepe, 50,000)
+
+![](https://i.imgur.com/CkrgUMx.png) Peter (peter, 2000)
+
+![](https://i.imgur.com/xZuPrJW.png) Phonix
+
+
 
 
 
