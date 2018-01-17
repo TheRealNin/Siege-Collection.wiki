@@ -281,8 +281,6 @@
 
 ![](https://i.imgur.com/sLB9nVm.png) Skull and Crossbones (skull, 5000)
 
-![](https://i.imgur.com/QZXlOnf.png) Skull (skull1, 2000)
-
 ![](https://i.imgur.com/ywVDCZO.png) Skull and Crossed Guns (skull2gun, 5000)
 
 ![](https://i.imgur.com/hL15og5.png) Ultramarines (skullomega, 5000)
@@ -893,3 +891,5 @@
 ![](https://i.imgur.com/FHpwGuS.png) Calamity Gaming Light (calamitygaming, 1000)
 
 ![](https://i.imgur.com/4EFUgko.png) Calamity Gaming Dark (calamitygaming2, 1000)
+
+![](https://i.imgur.com/QZXlOnf.png) Skull (skull1, 2000)
