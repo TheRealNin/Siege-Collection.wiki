@@ -273,8 +273,6 @@
 
 ![](https://i.imgur.com/JT5tW4y.png) Silver Medal (silver, 5000)
 
-![](https://i.imgur.com/fHhu5ZL.png) Singularity (singularity, 2000)
-
 ![](https://i.imgur.com/sLB9nVm.png) Skull and Crossbones (skull, 5000)
 
 ![](https://i.imgur.com/ywVDCZO.png) Skull and Crossed Guns (skull2gun, 5000)
@@ -320,8 +318,6 @@
 ![](https://i.imgur.com/Y2yMl56.png) Sword (swordrank1, 5000)
 
 ![](https://i.imgur.com/veJ820i.png) Crossed Swords (swordrank2, 10,000)
-
-![](https://i.imgur.com/h7qB9da.png) Sworn (sworn, 2000)
 
 ![](https://i.imgur.com/rakWy1z.png) Thor's Hammer (thor, 2000)
 
@@ -891,3 +887,7 @@
 ![](https://i.imgur.com/J6hMGnz.png) Real Bear (bouba, 2000)
 
 ![](https://i.imgur.com/4XQ5ND2.png) Australian NS2 Logo (AUSNS2LOGO1, 2000)
+
+![](https://i.imgur.com/fHhu5ZL.png) Singularity (singularity, 2000)
+
+![](https://i.imgur.com/h7qB9da.png) Sworn (sworn, 2000)
