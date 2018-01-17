@@ -361,7 +361,97 @@
 
 ![](https://i.imgur.com/u92ndrk.png) Special (special, 5000)
 
+![](https://i.imgur.com/JCmvK0G.png) Speeding Bird (speeding1, 5000)
 
+![](https://i.imgur.com/vAJanD6.png) Spiderman (spiderman, 2000)
+
+![](https://i.imgur.com/jI4OK4Z.png) Spongebob (spongebob, 2000)
+
+![](https://i.imgur.com/SrCDhP9.png) Spurdo (spurdo, 5000)
+
+![](https://i.imgur.com/F9SUDb2.png) Squad 5 Blue (squad5_blue, 100,000)
+
+![](https://i.imgur.com/H1TapU2.png) Squad 5 Gold (squad5_gold, 500,000)
+
+![](https://i.imgur.com/oRwNSIg.png) Squad 5 Silver (squad5_silver, 200,000)
+
+![](https://i.imgur.com/AcYsp8K.png) Squidward (squidward, 2000)
+
+![](https://i.imgur.com/SiGB5g6.png) Star (star, 10,000)
+
+![](https://i.imgur.com/dibfEhw.png) Star Wars Knights of the Old Republic (starwars, 5000)
+
+![](https://i.imgur.com/AubMPmG.png) Gold Star (star_gold_zav, 5000)
+
+![](https://i.imgur.com/0coDMgF.png) Steam Commander (steam_Commander, 50,000)
+
+![](https://i.imgur.com/nFFfen9.png) Steam Rookie (steam_Rookie, 10,000)
+
+![](https://i.imgur.com/mwBhEtX.png) Steam Sanji Survivor (steam_Sanji Survivor, 100,000)
+
+![](https://i.imgur.com/NFPlRCU.png) Steam Special Ops (steam_Special Ops, 200,000)
+
+![](https://i.imgur.com/NCKQEY5.png) Steam Squad Leader (steam_Squad Leader, 50,000)
+
+![](https://i.imgur.com/z2F2YTh.png) Steam Veteran (steam_Veteran, 10,000)
+
+![](https://i.imgur.com/P0liLpf.png) Superman (superman, 2000)
+
+![](https://i.imgur.com/gKtRDpJ.png) Viking (swedishviking, 2000)
+
+![](https://i.imgur.com/Y2yMl56.png) Sword (swordrank1, 5000)
+
+![](https://i.imgur.com/veJ820i.png) Crossed Swords (swordrank2, 10,000)
+
+![](https://i.imgur.com/h7qB9da.png) Sworn (sworn, 2000)
+
+![](https://i.imgur.com/MQdb85m.png) Team Littlebadge (Team_Littlebadge, 2000)
+
+![](https://i.imgur.com/rakWy1z.png) Thor's Hammer (thor, 2000)
+
+![](https://i.imgur.com/jnUu1br.png) Titus (titus, 2000)
+
+![](https://i.imgur.com/eVOsxQ2.png) Towers (towers, 10,000)
+
+![](https://i.imgur.com/y324okJ.png) Troll (troll, 2000)
+
+![](https://i.imgur.com/VBq0WXM.png) Trump (trump, 10,000)
+
+![](https://i.imgur.com/Td417bm.png) Tux (tux, 5000)
+
+![](https://i.imgur.com/MDolo66.png) Unknown (UKN, 2000)
+
+![](https://i.imgur.com/2ecs7uF.png) No Duck (ukt, 2000)
+
+![](https://i.imgur.com/SNErOi4.png) Unicord (unicorn, 2000)
+
+![](https://i.imgur.com/P5M5kSd.png) Deadpool (venator, 2000)
+
+![](https://i.imgur.com/86EOqSd.png) Wario (wario, 2000)
+
+![](https://i.imgur.com/lwlpzeZ.png) World Championship 2013 Gold (wc2013_gold, 200,000)
+
+![](https://i.imgur.com/2mOSIST.png) World Championship 2013 Shadow (wc2013_shadow, 500,000)
+
+![](https://i.imgur.com/o4XwPI6.png) World Championship 2013 Silver (wc2013_silver, 100,000)
+
+![](https://i.imgur.com/EckHkfq.png) World Championship 2013 Supporter (wc2013_supporter, 50,000)
+
+![](https://i.imgur.com/UB7tR8C.png) Weed (weed, weed1, weed2, weed3, weed4, weed5, weed6, weed7, weed8, weed9; 1000, 2000, 4000, 8000, 16,000, 32,000, 64,000, 128,000, 256,000, 512,000)
+
+![](https://i.imgur.com/EkeYsWu.png) Welder (welder, 5000)
+
+![](https://i.imgur.com/OScdx6p.png) Blue Wrench (wrench_blue, 5000)
+
+![](https://i.imgur.com/CXonOMx.png) Red Wrench (wrench_red, 5000)
+
+![](https://i.imgur.com/iXwI2RM.png) Polar Bear (xxourspolairexx, 2000)
+
+![](https://i.imgur.com/DvUlcOf.png) Yoda (yoda, 5000)
+
+![](https://i.imgur.com/1yaFkwS.png) Rolling Stones (zip, 5000)
+
+![](https://i.imgur.com/igP6r8S.png) ZM (ZMH, 2000)
 
 
 
