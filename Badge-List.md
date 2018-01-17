@@ -81,6 +81,8 @@
 
 ![](https://i.imgur.com/jQjNJnv.png) Developer (dev, 500,000)
 
+![](https://i.imgur.com/o30Fv4h.png) Ugandan Knuckles (de_wae
+
 ![](https://i.imgur.com/ObDq5Hf.png) Retired Developer (dev_retired, 500,000)
 
 ![](https://i.imgur.com/8QV42Uk.png) Blue Diamond (dmd_blue, 5000)
@@ -186,6 +188,28 @@
 ![](https://i.imgur.com/0KYxqzl.png) Heart (heart 5000)
 
 ![](https://i.imgur.com/NzsnfXt.png) Hello Kitty (hellokitty, 2000)
+
+![](https://i.imgur.com/x0WWqFp.png) Hughnicorn (hughnicorn, 2000)
+
+![](https://i.imgur.com/K7jRREV.png) Smiley Face (huze, 2000)
+
+![](https://i.imgur.com/2EHYIbJ.png) Lemur (hycks, 2000)
+
+![](https://i.imgur.com/yv4gAsZ.png) Walter White (Hyste, 2000)
+
+![](https://i.imgur.com/mZdMEpV.png) Iron Man (ironman, 2000)
+
+![](https://i.imgur.com/eCDe0fX.png) Super Effective S (ItsSuperEffective, 2000)
+
+![](https://i.imgur.com/dWSWk0P.png) Jason (jason, 2000)
+
+![](https://i.imgur.com/bxwbpQe.png) Grenade Launcher (jons_nightmare, 5000)
+
+![](https://i.imgur.com/kkBnE7K.png) Kappa (kappa1, 10,000)
+
+![](https://i.imgur.com/hv53Vhg.png) Ken (ken, 2000)
+
+
 
 
 ### Flags
