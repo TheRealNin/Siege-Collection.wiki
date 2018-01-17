@@ -424,7 +424,7 @@
 
 ![](https://i.imgur.com/2zAYuFk.png) Wales (WL, 2000)
 
-
+# Not Currently Available for Purchase 
 
 ### Other Flags
 
