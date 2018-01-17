@@ -187,8 +187,6 @@
 
 ![](https://i.imgur.com/xZuPrJW.png) Phoenix (phonix, 2000)
 
-![](https://i.imgur.com/Oe4g551.png) Pig (pig1, 2000)
-
 ![](https://i.imgur.com/hCLTvwP.png) Pistol (pistol, 5000)
 
 ![](https://i.imgur.com/sVtblSl.png) Plane (plane, 5000)
@@ -234,8 +232,6 @@
 ![](https://i.imgur.com/u92ndrk.png) Special (special, 5000)
 
 ![](https://i.imgur.com/JCmvK0G.png) Speeding Bird (speeding1, 5000)
-
-![](https://i.imgur.com/vAJanD6.png) Spiderman (spiderman, 2000)
 
 ![](https://i.imgur.com/SrCDhP9.png) Spurdo (spurdo, 5000)
 
@@ -891,3 +887,7 @@
 ![](https://i.imgur.com/94NJzXE.png) Scooby Doo (scooby, 2000)
 
 ![](https://i.imgur.com/NsWmYNS.png) Scream (scream, 5000)
+
+![](https://i.imgur.com/Oe4g551.png) Pig (pig1, 2000)
+
+![](https://i.imgur.com/vAJanD6.png) Spiderman (spiderman, 2000)
