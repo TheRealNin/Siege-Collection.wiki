@@ -131,8 +131,6 @@
 
 ![](https://i.imgur.com/K7jRREV.png) Smiley Face (huze, 2000)
 
-![](https://i.imgur.com/2EHYIbJ.png) Lemur (hycks, 2000)
-
 ![](https://i.imgur.com/eCDe0fX.png) Super Effective S (ItsSuperEffective, 2000)
 
 ![](https://i.imgur.com/FllcWt5.png) Grenade Launcher (jons_nightmare, 5000)
@@ -196,10 +194,6 @@
 ![](https://i.imgur.com/DTOM7U7.png) R2D2 (r2d2, 5000)
 
 ![](https://i.imgur.com/DeJLmrN.png) Red Cross (RC, 5000)
-
-![](https://i.imgur.com/iyq11Ax.png) Red Panda (redpanda, 2000)
-
-![](https://i.imgur.com/OxhOMU1.png) Android (robot, 5000)
 
 ![](https://i.imgur.com/4fM2jiV.png) Duck (rookie, 2000)
 
@@ -891,3 +885,9 @@
 ![](https://i.imgur.com/9JvjdxF.png) Marvin the Martian (marvin1, 2000)
 
 ![](https://i.imgur.com/yvjE3pd.png) kK_G (kK_G, 2000)
+
+![](https://i.imgur.com/OxhOMU1.png) Android (robot, 5000)
+
+![](https://i.imgur.com/iyq11Ax.png) Red Panda (redpanda, 2000)
+
+![](https://i.imgur.com/2EHYIbJ.png) Lemur (hycks, 2000)
