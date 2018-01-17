@@ -7,8 +7,6 @@
 
 ![](https://i.imgur.com/AwIRNBd.png) Angel Wings (angelwing1, 5000)
 
-![](https://i.imgur.com/4XQ5ND2.png) Australian NS2 Logo (AUSNS2LOGO1, 2000)
-
 ![](https://i.imgur.com/8PU17AJ.png) Kangaroo (AUSNS2ROO1, 2000)
 
 ![](https://i.imgur.com/DJeMqBs.png) Gorge Love (Bani3, 10,000)
@@ -24,8 +22,6 @@
 ![](https://i.imgur.com/K58OBk2.png) Boo (BooRank1, 5000)
 
 ![](https://i.imgur.com/vPEsEKx.png) Watchman Button (borsing, 5000)
-
-![](https://i.imgur.com/J6hMGnz.png) Real Bear (bouba, 2000)
 
 ![](https://i.imgur.com/cCMAm0V.png) Cartoon Bear (bouba2, 5000)
 
@@ -891,3 +887,7 @@
 ![](https://i.imgur.com/4EFUgko.png) Calamity Gaming Dark (calamitygaming2, 1000)
 
 ![](https://i.imgur.com/QZXlOnf.png) Skull (skull1, 2000)
+
+![](https://i.imgur.com/J6hMGnz.png) Real Bear (bouba, 2000)
+
+![](https://i.imgur.com/4XQ5ND2.png) Australian NS2 Logo (AUSNS2LOGO1, 2000)
