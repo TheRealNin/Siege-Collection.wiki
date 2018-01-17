@@ -25,6 +25,32 @@
 
 ![](https://i.imgur.com/5JduAuo.png) Bob the Builder (bob, 5000)
 
+![](https://i.imgur.com/K58OBk2.png) Boo (BooRank1, 5000)
+
+![](https://i.imgur.com/vPEsEKx.png) Watchman Button (borsing, 5000)
+
+![](https://i.imgur.com/J6hMGnz.png) Real Bear (bouba, 2000)
+
+![](https://i.imgur.com/cCMAm0V.png) Cartoon Bear (bouba2, 5000)
+
+![](https://i.imgur.com/NPYdthz.png) Teddy Bear (bouba3, 5000)
+
+![](https://i.imgur.com/ZYaFJ5R.png) BP Logo (bp, 5000)
+
+![](https://i.imgur.com/kZTobKk.png) Bronze Medal (bronze, 1000)
+
+![](https://i.imgur.com/h9P6t6y.png) C3P0 (c3po, 5000)
+
+![](https://i.imgur.com/FHpwGuS.png) Calamity Gaming Light (calamitygaming, 1000)
+
+![](https://i.imgur.com/4EFUgko.png) Calamity Gaming 2 (calamitygaming2, 1000)
+
+![](https://i.imgur.com/5gNZgZB.png) Calculator (calc, 5000)
+
+![](https://i.imgur.com/3mx4LUh.png) Carrot (carrot, 2000)
+
+![](https://i.imgur.com/Muc6MT1.png) Caterpillar (Caterpillar1, 2000)
+
 
 
 
