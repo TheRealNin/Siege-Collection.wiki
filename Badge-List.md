@@ -291,8 +291,75 @@
 
 ![](https://i.imgur.com/CkrgUMx.png) Peter (peter, 2000)
 
-![](https://i.imgur.com/xZuPrJW.png) Phonix
+![](https://i.imgur.com/xZuPrJW.png) Phoenix (phonix, 2000)
 
+![](https://i.imgur.com/Oe4g551.png) Pig (pig1, 2000)
+
+![](https://i.imgur.com/YyniOrS.png) Pig Smile (pigsmile, 2000)
+
+![](https://i.imgur.com/hCLTvwP.png) Pistol (pistol, 5000)
+
+![](https://i.imgur.com/sVtblSl.png) Plane (plane, 5000)
+
+![](https://i.imgur.com/JfpqLcf.png) Plankton (plankton, 2000)
+
+![](https://i.imgur.com/G2hlkcl.png) NS2 Playtester (playtester, 200,000)
+
+![](https://i.imgur.com/zHwlsnT.png) Jack o' Lantern (pumpkin, 5000)
+
+![](https://i.imgur.com/Rc6mMg1.png) Cartoon Jack o' Lantern (pumpkin1, 2000)
+
+![](https://i.imgur.com/ZuAo44D.png) Dark Jack o' Lantern (pumpkin2, 5000)
+
+![](https://i.imgur.com/WXFZWA6.png) QuickMan (quickman, 2000)
+
+![](https://i.imgur.com/DTOM7U7.png) R2D2 (r2d2, 5000)
+
+![](https://i.imgur.com/DeJLmrN.png) Red Cross (RC, 5000)
+
+![](https://i.imgur.com/iyq11Ax.png) Red Panda (redpanda, 2000)
+
+![](https://i.imgur.com/hiH7rtP.png) RoboCop (robocop, 5000)
+
+![](https://i.imgur.com/OxhOMU1.png) Android (robot, 5000)
+
+![](https://i.imgur.com/4fM2jiV.png) Duck (rookie, 2000)
+
+![](https://i.imgur.com/jyn6Ka8.png) Rrf (rrf, 2000)
+
+![](https://i.imgur.com/ReQB4Ly.png) Rust Logo (rust, 2000)
+
+![](https://i.imgur.com/hl72Aus.png) Lettuce (salade, 2000)
+
+![](https://i.imgur.com/BLrQoQK.png) Salt (salt, salt2, salt3, salt4; 2000, 4000, 8000, 16,000)
+
+![](https://i.imgur.com/94NJzXE.png) Scooby Doo (scooby, 2000)
+
+![](https://i.imgur.com/NsWmYNS.png) Scream (scream, 5000)
+
+![](https://i.imgur.com/xwo8OuN.png) Doubloons and Crossbones (scurvy, 2000)
+
+![](https://i.imgur.com/l7kVjnb.png) Happy Merchant (shlomo, 10,000)
+
+![](https://i.imgur.com/JT5tW4y.png) Silver Medal (silver, 5000)
+
+![](https://i.imgur.com/fHhu5ZL.png) Singularity (singularity, 2000)
+
+![](https://i.imgur.com/sLB9nVm.png) Skull and Crossbones (skull, 5000)
+
+![](https://i.imgur.com/QZXlOnf.png) Skull (skull1, 2000)
+
+![](https://i.imgur.com/ywVDCZO.png) Skull and Crossed Guns (skull2gun, 5000)
+
+![](https://i.imgur.com/hL15og5.png) Ultramarines (skullomega, 5000)
+
+![](https://i.imgur.com/xFllSkw.png) Laughing Skull (skullskul, 2000)
+
+![](https://i.imgur.com/XyOdO0H.png) Sonic (sonic, 10,000)
+
+![](https://i.imgur.com/4sasbY6.png) Grim Reaper (soulreaper, 5000)
+
+![](https://i.imgur.com/u92ndrk.png) Special (special, 5000)
 
 
 
