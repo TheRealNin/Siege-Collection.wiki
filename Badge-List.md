@@ -177,10 +177,6 @@
 
 ![](https://i.imgur.com/kxkyyDr.png) Lemon (lemon, 5000)
 
-![](https://i.imgur.com/HFrbwaF.png) LuckyFuckers Badge (lfbadge, 5000)
-
-![](https://i.imgur.com/rZGZXNG.png) ENSL LuckyFuckers Team (lfteam, 10,000)
-
 ![](https://i.imgur.com/5oHoRos.png) Rorschach (linconnu, 2000)
 
 ![](https://i.imgur.com/doyVrhw.png) Lisa (lisa, 2000)
@@ -891,3 +887,7 @@
 ![](https://i.imgur.com/o4XwPI6.png) World Championship 2013 Silver (wc2013_silver, 100,000)
 
 ![](https://i.imgur.com/EckHkfq.png) World Championship 2013 Supporter (wc2013_supporter, 50,000)
+
+![](https://i.imgur.com/HFrbwaF.png) LuckyFuckers Badge (lfbadge, 5000)
+
+![](https://i.imgur.com/rZGZXNG.png) ENSL LuckyFuckers Team (lfteam, 10,000)
