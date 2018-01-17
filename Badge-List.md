@@ -85,8 +85,6 @@
 
 ![](https://i.imgur.com/Ys0f6a2.png) Silver Diamond (dmd_silver, 5000)
 
-![](https://i.imgur.com/uwJnT0K.png) Doge1 (doge1, 1000)
-
 ![](https://i.imgur.com/DqleWg9.png) Doge2 (doge2, 2000)
 
 ![](https://i.imgur.com/BLyQxi7.png) Doge3 (doge3, 2000)
@@ -891,3 +889,5 @@
 ![](https://i.imgur.com/fHhu5ZL.png) Singularity (singularity, 2000)
 
 ![](https://i.imgur.com/h7qB9da.png) Sworn (sworn, 2000)
+
+![](https://i.imgur.com/uwJnT0K.png) Doge1 (doge1, 1000)
