@@ -144,8 +144,6 @@
 
 ![](https://i.imgur.com/ro3r3sp.png) Gabon (GA, 2000)
 
-![](https://i.imgur.com/CcXTbEi.png) United Kingdom (GB, 2000)
-
 ![](https://i.imgur.com/QH0VWHH.png) Grenada (GD, 2000)
 
 ![](https://i.imgur.com/l9xDiHP.png) Georgia (GE, 2000)
@@ -403,3 +401,39 @@
 ![](https://i.imgur.com/Tpz7AyB.png) Taiwan (TW, 2000)
 
 ![](https://i.imgur.com/Cf1kuw4.png) Tanzania (TZ, 2000)
+
+![](https://i.imgur.com/2xSEvpL.png) Ukraine (UA, 2000)
+
+![](https://i.imgur.com/iOKEkp0.png) Uganda (UG, 2000)
+
+![](https://i.imgur.com/nSJNUOl.png) United Kingdom (UK, 2000)
+
+![](https://i.imgur.com/eSFnN8D.png) United Nations (UNO, 2000)
+
+![](https://i.imgur.com/7vKCP8Y.png) United States of America (US, 2000)
+
+![](https://i.imgur.com/KES3KmC.png) Uruguay (UY, 2000)
+
+![](https://i.imgur.com/Wh77A96.png) Uzbekistan (UZ, 2000)
+
+![](https://i.imgur.com/JqYzTv6.png) Saint Vincent and Grenadines (VC, 2000)
+
+![](https://i.imgur.com/EwySV3P.png) Venezuela (VE, 2000)
+
+![](https://i.imgur.com/xkioajJ.png) British Virgin Islands (VG, 2000)
+
+![](https://i.imgur.com/gzKjbz7.png) Virgin Islands (VI, 2000)
+
+![](https://i.imgur.com/xVH9zih.png) Viet Nam (VN, 2000)
+
+![](https://i.imgur.com/934VWBd.png) Samoa (WA, 2000)
+
+![](https://i.imgur.com/2zAYuFk.png) Wales (WL, 2000)
+
+![](https://i.imgur.com/4wFUUBy.png) Yemen (YE, 2000)
+
+![](https://i.imgur.com/ckkGMVW.png) South Africa (ZA, 2000)
+
+![](https://i.imgur.com/YA87rgQ.png) Zambia (ZM, 2000)
+
+![](https://i.imgur.com/kI5R85X.png) Zimbabwe (ZW, 2000)
