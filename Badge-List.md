@@ -71,6 +71,18 @@
 
 ![](https://i.imgur.com/D2NbVRj.png) Cow (cow1, 5000)
 
+![](https://i.imgur.com/tdRdyz4.png) Mr.Krabs (crabs, 5000)
+
+![](https://i.imgur.com/ysU1twG.png) Crown (crown, 5000)
+
+![](https://i.imgur.com/mbkc3p3.png) Dark NS2 Eye (darkeye1, 5000)
+
+![](https://i.imgur.com/7B8zRST.png) Delux (delux, 2000)
+
+![](https://i.imgur.com/jQjNJnv.png) Developer (dev, 500,000)
+
+![](https://i.imgur.com/ObDq5Hf.png) Retired Developer (dev_retired, 500,000)
+
 
 
 
