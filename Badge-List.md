@@ -203,8 +203,6 @@
 
 ![](https://i.imgur.com/sLB9nVm.png) Skull and Crossbones (skull, 5000)
 
-![](https://i.imgur.com/ywVDCZO.png) Skull and Crossed Guns (skull2gun, 5000)
-
 ![](https://i.imgur.com/hL15og5.png) Ultramarines (skullomega, 5000)
 
 ![](https://i.imgur.com/xFllSkw.png) Laughing Skull (skullskul, 2000)
@@ -891,3 +889,5 @@
 ![](https://i.imgur.com/xwo8OuN.png) Doubloons and Crossbones (scurvy, 2000)
 
 ![](https://i.imgur.com/ZuAo44D.png) Dark Jack o' Lantern (pumpkin2, 5000)
+
+![](https://i.imgur.com/ywVDCZO.png) Skull and Crossed Guns (skull2gun, 5000)
