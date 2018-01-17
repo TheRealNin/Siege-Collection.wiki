@@ -275,7 +275,7 @@
 
 ![](https://i.imgur.com/4fM2jiV.png) Duck (rookie, 2000)
 
-![](https://i.imgur.com/BLrQoQK.png) Salt (salt, salt2, salt3, salt4; 2000, 4000, 8000, 16,000)
+![](https://i.imgur.com/BLrQoQK.png) Salt (salt, salt2, salt3, salt4; 2000, 4000, 6000, 8000)
 
 ![](https://i.imgur.com/94NJzXE.png) Scooby Doo (scooby, 2000)
 
