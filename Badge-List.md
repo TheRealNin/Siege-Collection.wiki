@@ -207,17 +207,11 @@
 
 ![](https://i.imgur.com/iyq11Ax.png) Red Panda (redpanda, 2000)
 
-![](https://i.imgur.com/hiH7rtP.png) RoboCop (robocop, 5000)
-
 ![](https://i.imgur.com/OxhOMU1.png) Android (robot, 5000)
 
 ![](https://i.imgur.com/4fM2jiV.png) Duck (rookie, 2000)
 
 ![](https://i.imgur.com/BLrQoQK.png) Salt (salt, salt2, salt3, salt4; 2000, 4000, 6000, 8000)
-
-![](https://i.imgur.com/94NJzXE.png) Scooby Doo (scooby, 2000)
-
-![](https://i.imgur.com/NsWmYNS.png) Scream (scream, 5000)
 
 ![](https://i.imgur.com/xwo8OuN.png) Doubloons and Crossbones (scurvy, 2000)
 
@@ -891,3 +885,9 @@
 ![](https://i.imgur.com/5oHoRos.png) Rorschach (linconnu, 2000)
 
 ![](https://i.imgur.com/CkrgUMx.png) Peter (peter, 2000)
+
+![](https://i.imgur.com/hiH7rtP.png) RoboCop (robocop, 5000)
+
+![](https://i.imgur.com/94NJzXE.png) Scooby Doo (scooby, 2000)
+
+![](https://i.imgur.com/NsWmYNS.png) Scream (scream, 5000)
