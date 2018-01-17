@@ -139,8 +139,6 @@
 
 ![](https://i.imgur.com/kkBnE7K.png) Kappa (kappa1, 10,000)
 
-![](https://i.imgur.com/yvjE3pd.png) kK_G (kK_G, 2000)
-
 ![](https://i.imgur.com/CedQEAj.png) Shovel Knight (knight, 5000)
 
 ![](https://i.imgur.com/9lDHv0L.png) Ni! (knightswhosayni, 5000)
@@ -891,3 +889,5 @@
 ![](https://i.imgur.com/mNIkB9R.png) Gladiator (gladiator, 2000)
 
 ![](https://i.imgur.com/9JvjdxF.png) Marvin the Martian (marvin1, 2000)
+
+![](https://i.imgur.com/yvjE3pd.png) kK_G (kK_G, 2000)
