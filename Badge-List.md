@@ -45,15 +45,15 @@
 
 ![](https://i.imgur.com/4EFUgko.png) Calamity Gaming Dark (calamitygaming2, 1000)
 
-![](https://i.imgur.com/5gNZgZB.png) Calculator (calc, 5000)
+![](https://i.imgur.com/5gNZgZB.png) Calculator (calc, 2000)
 
 ![](https://i.imgur.com/3mx4LUh.png) Carrot (carrot, 2000)
 
-![](https://i.imgur.com/Muc6MT1.png) Caterpillar (Caterpillar1, 2000)
+![](https://i.imgur.com/Muc6MT1.png) Caterpillar (Caterpillar1, 1000)
 
 ![](https://i.imgur.com/LtphUd6.png) Catwoman (catwoman, 5000)
 
-![](https://i.imgur.com/OkCZtY1.png) Chicken wing (Chicken wing, 2000)
+![](https://i.imgur.com/OkCZtY1.png) Chicken wing (Chicken wing, 1000)
 
 ![](https://i.imgur.com/DUQ32UF.png) Chocobo (chocobo1, 5000)
 
@@ -82,6 +82,44 @@
 ![](https://i.imgur.com/jQjNJnv.png) Developer (dev, 500,000)
 
 ![](https://i.imgur.com/ObDq5Hf.png) Retired Developer (dev_retired, 500,000)
+
+![](https://i.imgur.com/8QV42Uk.png) Blue Diamond (dmd_blue, 5000)
+
+![](https://i.imgur.com/xBQSfeW.png) Diamond (dmd_diamond, 5000)
+
+![](https://i.imgur.com/tL6lQPp.png) Gold Diamond (dmd_gold, 5000)
+
+![](https://i.imgur.com/zDap0So.png) Green Diamond (dmd_green, 5000)
+
+![](https://i.imgur.com/xPJvoC0.png) Neon Blue Diamond (dmd_neonblue, 5000)
+
+![](https://i.imgur.com/EcWfHKg.png) Neon Green Diamond (dmd_neongreen, 5000)
+
+![](https://i.imgur.com/RO5tUlD.png) Neon Red Diamond (dmd_neonred, 5000)
+
+![](https://i.imgur.com/MOxAEfe.png) Orange Diamond (dmd_orange, 5000)
+
+![](https://i.imgur.com/236uh7b.png) Pink Diamond (dmd_pink, 5000)
+
+![](https://i.imgur.com/ADNGVf1.png) Purple Diamond (dmd_purple, 5000)
+
+![](https://i.imgur.com/xwwiWuF.png) Red Diamond (dmd_red, 5000)
+
+![](https://i.imgur.com/Ys0f6a2.png) Silver Diamond (dmd_silver, 5000)
+
+![](https://i.imgur.com/uwJnT0K.png) Low Tier Doge (doge1, 1000)
+
+![](https://i.imgur.com/DqleWg9.png) Mid Tier Doge (doge2, 2000)
+
+![](https://i.imgur.com/BLyQxi7.png) High Tier Doge (doge3, 5000)
+
+![](https://i.imgur.com/yxGrdwm.png) Down Arrow / Blue V (down, 5000)
+
+![](https://i.imgur.com/cyoAZ3Q.png) Dracula (dracula, 5000)
+
+![](https://i.imgur.com/XLT3FTF.png) Dragon (dragon1, 5000)
+
+![](https://i.imgur.com/NzI5kqS.png) Game Controller (dskor_a, 5000)
 
 
 
