@@ -63,12 +63,6 @@
 
 ![](https://i.imgur.com/WkNq1dx.png) Cockatiel (cockatiel, 2000)
 
-![](https://i.imgur.com/F9Dww7A.png) Vanilla Commander Badge (commander, 50,000)
-
-![](https://i.imgur.com/QUzHmK1.png) Community Development Team (community_dev, 500,000)
-
-![](https://i.imgur.com/XJ01mDY.png) Constellation (constellation, 200,000)
-
 ![](https://i.imgur.com/D2NbVRj.png) Cow (cow1, 5000)
 
 ![](https://i.imgur.com/tdRdyz4.png) Mr.Krabs (crabs, 5000)
@@ -79,11 +73,7 @@
 
 ![](https://i.imgur.com/7B8zRST.png) Delux (delux, 2000)
 
-![](https://i.imgur.com/jQjNJnv.png) Developer (dev, 500,000)
-
 ![](https://i.imgur.com/t7gRFGT.png) Ugandan Knuckles (de_wae, 5000)
-
-![](https://i.imgur.com/ObDq5Hf.png) Retired Developer (dev_retired, 500,000)
 
 ![](https://i.imgur.com/8QV42Uk.png) Blue Diamond (dmd_blue, 5000)
 
@@ -225,8 +215,6 @@
 
 ![](https://i.imgur.com/doyVrhw.png) Lisa (lisa, 2000)
 
-![](https://i.imgur.com/OTQInzE.png) Maptester (maptester, 500,000)
-
 ![](https://i.imgur.com/GQ3z9hW.png) Marine (marine, 5000)
 
 ![](https://i.imgur.com/O2LiDBN.png) Mario (mario, 10,000)
@@ -265,13 +253,9 @@
 
 ![](https://i.imgur.com/cXL8YJC.png) NS2 Logo (ns clawmarks, 10,000)
 
-![](https://i.imgur.com/LpBkuzh.png) NS1 Playtester (ns1_playtester, 200,000)
-
 ![](https://i.imgur.com/QWznUGy.png) Alt NS2 Logo (ns2, 10,000)
 
 ![](https://i.imgur.com/6wjt2xm.png) NS2 Learn (ns2learn, 10,000)
-
-![](https://i.imgur.com/fJy29gI.png) NS2 Player (NS2PL, 10,000)
 
 ![](https://i.imgur.com/gflSE3B.png) NS1 Eye (nseye, 5000)
 
@@ -302,8 +286,6 @@
 ![](https://i.imgur.com/sVtblSl.png) Plane (plane, 5000)
 
 ![](https://i.imgur.com/JfpqLcf.png) Plankton (plankton, 2000)
-
-![](https://i.imgur.com/G2hlkcl.png) NS2 Playtester (playtester, 200,000)
 
 ![](https://i.imgur.com/zHwlsnT.png) Jack o' Lantern (pumpkin, 5000)
 
@@ -368,12 +350,6 @@
 ![](https://i.imgur.com/jI4OK4Z.png) Spongebob (spongebob, 2000)
 
 ![](https://i.imgur.com/SrCDhP9.png) Spurdo (spurdo, 5000)
-
-![](https://i.imgur.com/F9SUDb2.png) Squad 5 Blue (squad5_blue, 100,000)
-
-![](https://i.imgur.com/H1TapU2.png) Squad 5 Gold (squad5_gold, 500,000)
-
-![](https://i.imgur.com/oRwNSIg.png) Squad 5 Silver (squad5_silver, 200,000)
 
 ![](https://i.imgur.com/AcYsp8K.png) Squidward (squidward, 2000)
 
@@ -890,3 +866,28 @@
 ![](https://i.imgur.com/YA87rgQ.png) Zambia (ZM, 2000)
 
 ![](https://i.imgur.com/kI5R85X.png) Zimbabwe (ZW, 2000)
+
+### Removed Badges
+
+![](https://i.imgur.com/F9Dww7A.png) Vanilla Commander Badge (commander, 50,000)
+
+![](https://i.imgur.com/QUzHmK1.png) Community Development Team (community_dev, 500,000)
+
+![](https://i.imgur.com/F9SUDb2.png) Squad 5 Blue (squad5_blue, 100,000)
+
+![](https://i.imgur.com/H1TapU2.png) Squad 5 Gold (squad5_gold, 500,000)
+
+![](https://i.imgur.com/oRwNSIg.png) Squad 5 Silver (squad5_silver, 200,000)
+
+![](https://i.imgur.com/jQjNJnv.png) Developer (dev, 500,000)
+
+![](https://i.imgur.com/ObDq5Hf.png) Retired Developer (dev_retired, 500,000)
+
+![](https://i.imgur.com/OTQInzE.png) Maptester (maptester, 500,000)
+
+![](https://i.imgur.com/G2hlkcl.png) NS2 Playtester (playtester, 200,000)
+
+![](https://i.imgur.com/LpBkuzh.png) NS1 Playtester (ns1_playtester, 200,000)
+
+![](https://i.imgur.com/XJ01mDY.png) Constellation (constellation, 200,000)
+
