@@ -854,8 +854,6 @@
 
 ![](https://i.imgur.com/hl72Aus.png) Lettuce (salade, 2000)
 
-![](https://i.imgur.com/hl72Aus.png) Lettuce (salade, 2000)
-
 ![](https://i.imgur.com/YyniOrS.png) Pig Smile (pigsmile, 2000)
 
 ![](https://i.imgur.com/sjV5LBM.png) Nos Armory (nos_armory, 2000)
