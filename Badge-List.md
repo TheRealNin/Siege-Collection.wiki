@@ -292,7 +292,7 @@
 
 ![](https://i.imgur.com/Lf6kXWn.png) Nigeria (NG, 2000)
 
-![](https://i.imgur.com/Lf6kXWn.png) Nicaragua (NI, 2000)
+![](https://i.imgur.com/BWDINj0.png) Nicaragua (NI, 2000)
 
 ![](https://i.imgur.com/93Kt57B.png) Netherlands (NL, 2000)
 
