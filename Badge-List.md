@@ -362,8 +362,6 @@
 
 ### Available Flags
 
-![](https://i.imgur.com/JoDydQR.png) Antarctica (AQ, 2000)
-
 ![](https://i.imgur.com/HxE9gNk.png) Australia (AU, 2000)
 
 ![](https://i.imgur.com/SUCi1Xv.png) Belgium (BE, 2000)
@@ -377,8 +375,6 @@
 ![](https://i.imgur.com/aaX9FVC.png) China (CN, 2000)
 
 ![](https://i.imgur.com/EdxCPd3.png) Germany (DE, 2000)
-
-![](https://i.imgur.com/aLPzwVl.png) England (EN, 2000)
 
 ![](https://i.imgur.com/spblT4Q.png) Spain (ES, 2000)
 
@@ -404,8 +400,6 @@
 
 ![](https://i.imgur.com/RGgzCjw.png) Russian Federation (RU, 2000)
 
-![](https://i.imgur.com/cdDyqHB.png) Scotland (SF, 2000)
-
 ![](https://i.imgur.com/2xSEvpL.png) Ukraine (UA, 2000)
 
 ![](https://i.imgur.com/nSJNUOl.png) United Kingdom (UK, 2000)
@@ -413,8 +407,6 @@
 ![](https://i.imgur.com/eSFnN8D.png) United Nations (UNO, 2000)
 
 ![](https://i.imgur.com/7vKCP8Y.png) United States of America (US, 2000)
-
-![](https://i.imgur.com/2zAYuFk.png) Wales (WL, 2000)
 
 # Not Currently Available for Purchase 
 
@@ -437,6 +429,8 @@
 ![](https://i.imgur.com/SKkVrqy.png) Netherlands Antilles (AN, 2000)
 
 ![](https://i.imgur.com/lnBFa5r.png) Angola (AO, 2000)
+
+![](https://i.imgur.com/JoDydQR.png) Antarctica (AQ, 2000)
 
 ![](https://i.imgur.com/XjZkK3u.png) Argentina (AR, 2000)
 
@@ -521,6 +515,8 @@
 ![](https://i.imgur.com/ykgaKRT.png) Estonia (EE, 2000)
 
 ![](https://i.imgur.com/V5iJinN.png) Egypt (EG, 2000)
+
+![](https://i.imgur.com/aLPzwVl.png) England (EN, 2000)
 
 ![](https://i.imgur.com/W83u8au.png) Eritrea (ER, 2000)
 
@@ -722,6 +718,8 @@
 
 ![](https://i.imgur.com/tANG4tz.png) Sweden (SE, 2000)
 
+![](https://i.imgur.com/cdDyqHB.png) Scotland (SF, 2000)
+
 ![](https://i.imgur.com/lbzDFam.png) Singapore (SG, 2000)
 
 ![](https://i.imgur.com/fOFQedy.png) Slovenia (SI, 2000)
@@ -791,6 +789,8 @@
 ![](https://i.imgur.com/xVH9zih.png) Viet Nam (VN, 2000)
 
 ![](https://i.imgur.com/934VWBd.png) Samoa (WA, 2000)
+
+![](https://i.imgur.com/2zAYuFk.png) Wales (WL, 2000)
 
 ![](https://i.imgur.com/4wFUUBy.png) Yemen (YE, 2000)
 
