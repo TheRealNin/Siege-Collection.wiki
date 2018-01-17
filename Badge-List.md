@@ -119,11 +119,11 @@
 
 ![](https://i.imgur.com/txTHBxJ.png) ENSL Winner 2016 (enssl, 5000)
 
-![](https://i.imgur.com/epGcPrs.png) Exo (exo, exo2, exo3; 2000, 4000, 8000)
+![](https://i.imgur.com/epGcPrs.png) Exo (exo, exo2, exo3; 2000, 4000, 6000)
 
 ![](https://i.imgur.com/AzbEdlS.png) Feels (feels, 5000)
 
-![](https://i.imgur.com/9KYSccF.png) Finger (finger, finger2, finger3; 2000, 4000, 8000)
+![](https://i.imgur.com/9KYSccF.png) Finger (finger, finger2, finger3; 2000, 4000, 6000)
 
 ![](https://i.imgur.com/pUTDeFP.png) Fire (fire, 5000)
 
@@ -365,7 +365,7 @@
 
 ![](https://i.imgur.com/EckHkfq.png) World Championship 2013 Supporter (wc2013_supporter, 50,000)
 
-![](https://i.imgur.com/UB7tR8C.png) Weed (weed, weed1, weed2, weed3, weed4, weed5, weed6, weed7, weed8, weed9; 1000, 2000, 4000, 8000, 16,000, 32,000, 64,000, 128,000, 256,000, 512,000)
+![](https://i.imgur.com/UB7tR8C.png) Weed (weed, weed1, weed2, weed3, weed4, weed5, weed6, weed7, weed8, weed9; 2000, 4000, 6000, 8000, 10,000, 12,000, 14,000, 16,000, 18,000, 20,000)
 
 ![](https://i.imgur.com/EkeYsWu.png) Welder (welder, 5000)
 
