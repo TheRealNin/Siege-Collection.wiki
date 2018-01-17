@@ -368,7 +368,7 @@
 
 ![](https://i.imgur.com/F75hegP.png) Sao Tome and Principe (ST, 2000)
 
-![](https://i.imgur.com/F75hegP.png) El Salvador (SV, 2000)
+![](https://i.imgur.com/0r2yNYi.png) El Salvador (SV, 2000)
 
 ![](https://i.imgur.com/lvtSZxv.png) Syrian Arab Republic (SY, 2000)
 
