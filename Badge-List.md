@@ -51,8 +51,6 @@
 
 ![](https://i.imgur.com/LtphUd6.png) Catwoman (catwoman, 2000)
 
-![](https://i.imgur.com/OkCZtY1.png) Chicken wing (Chicken wing, 1000)
-
 ![](https://i.imgur.com/DUQ32UF.png) Chocobo (chocobo1, 5000)
 
 ![](https://i.imgur.com/Hq0IOUQ.png) NS2 Claw Marks (clawmarks, 5000)
@@ -890,3 +888,5 @@
 ![](https://i.imgur.com/9NaGfdS.png) Allin (allin, 1000)
 
 ![](https://i.imgur.com/zRBsTel.png) frSf (frSf, 1000)
+
+![](https://i.imgur.com/OkCZtY1.png) Chicken wing (Chicken wing, 1000)
