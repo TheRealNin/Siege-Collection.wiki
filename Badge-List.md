@@ -1,8 +1,6 @@
 # Siege Badges 
 **_[Badge] Name (badge code, price)_**
 
-![](https://i.imgur.com/Uy78NyT.png) Admin (admin, 100,000)
-
 ![](https://i.imgur.com/hUT2yPt.png) Aigle (aigle, 5000)
 
 ![](https://i.imgur.com/AwIRNBd.png) Angel Wings (angelwing1, 5000)
@@ -188,8 +186,6 @@
 ![](https://i.imgur.com/9JvjdxF.png) Marvin the Martian (marvin1, 2000)
 
 ![](https://i.imgur.com/Yz2bdUs.png) Mimic (mimic, 2000)
-
-![](https://i.imgur.com/19k8fJC.png) Mod (mod, 50,000)
 
 ![](https://i.imgur.com/rqYAOUD.png ) Nos SystemOp Blue (nos_sysopblue, 10,000)
 
@@ -891,3 +887,7 @@
 ![](https://i.imgur.com/rZGZXNG.png) ENSL LuckyFuckers Team (lfteam, 10,000)
 
 ![](https://i.imgur.com/hv53Vhg.png) Ken (ken, 2000)
+
+![](https://i.imgur.com/Uy78NyT.png) Admin (admin, 100,000)
+
+![](https://i.imgur.com/19k8fJC.png) Mod (mod, 50,000)
