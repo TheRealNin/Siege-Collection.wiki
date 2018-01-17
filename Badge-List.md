@@ -187,8 +187,6 @@
 
 ![](https://i.imgur.com/Rc6mMg1.png) Cartoon Jack o' Lantern (pumpkin1, 2000)
 
-![](https://i.imgur.com/ZuAo44D.png) Dark Jack o' Lantern (pumpkin2, 5000)
-
 ![](https://i.imgur.com/WXFZWA6.png) QuickMan (quickman, 2000)
 
 ![](https://i.imgur.com/DTOM7U7.png) R2D2 (r2d2, 5000)
@@ -891,3 +889,5 @@
 ![](https://i.imgur.com/2EHYIbJ.png) Lemur (hycks, 2000)
 
 ![](https://i.imgur.com/xwo8OuN.png) Doubloons and Crossbones (scurvy, 2000)
+
+![](https://i.imgur.com/ZuAo44D.png) Dark Jack o' Lantern (pumpkin2, 5000)
