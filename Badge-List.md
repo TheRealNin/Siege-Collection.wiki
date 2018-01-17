@@ -121,8 +121,6 @@
 
 ![](https://i.imgur.com/2vh44gc.png) Toon Ghost (ghost, 5000)
 
-![](https://i.imgur.com/mNIkB9R.png) Gladiator (gladiator, 2000)
-
 ![](https://i.imgur.com/7oRd9Qr.png) Gold Metal (gold, 10,000)
 
 ![](https://i.imgur.com/obRmA6t.png) Green Bug (greenbug1, 2000)
@@ -891,3 +889,5 @@
 ![](https://i.imgur.com/vAJanD6.png) Spiderman (spiderman, 2000)
 
 ![](https://i.imgur.com/MDolo66.png) Unknown (UKN, 2000)
+
+![](https://i.imgur.com/mNIkB9R.png) Gladiator (gladiator, 2000)
