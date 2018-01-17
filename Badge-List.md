@@ -394,6 +394,8 @@
 
 ![](https://i.imgur.com/96VIVIk.png) Switzerland (CH, 2000)
 
+![](https://i.imgur.com/aaX9FVC.png) China (CN, 2000)
+
 ![](https://i.imgur.com/EdxCPd3.png) Germany (DE, 2000)
 
 ![](https://i.imgur.com/aLPzwVl.png) England (EN, 2000)
@@ -511,8 +513,6 @@
 ![](https://i.imgur.com/vUdeaHj.png) Chile (CL, 2000)
 
 ![](https://i.imgur.com/FeasB1Y.png) Cameroon (CM, 2000)
-
-![](https://i.imgur.com/aaX9FVC.png) China (CN, 2000)
 
 ![](https://i.imgur.com/5e169fC.png) Colombia (CO, 2000)
 
