@@ -329,3 +329,47 @@
 ![](https://i.imgur.com/tALQj4w.png) Palau (PW, 2000)
 
 ![](https://i.imgur.com/TDrdIEy.png) Paraguay (PY, 2000)
+
+![](https://i.imgur.com/3pJxhBQ.png) Qatar (QA, 2000)
+
+![](https://i.imgur.com/Y3LWXVN.png) Romania (RO, 2000)
+
+![](https://i.imgur.com/Mo0sDeo.png) Serbia (RS, 2000)
+
+![](https://i.imgur.com/RGgzCjw.png) Russian Federation (RU, 2000)
+
+![](https://i.imgur.com/Fiymw4Z.png) Rwanda (RW, 2000)
+
+![](https://i.imgur.com/CBUuRi5.png) Saudi Arabia (SA, 2000)
+
+![](https://i.imgur.com/mn8JrDu.png) Solomon Islands (SB, 2000)
+
+![](https://i.imgur.com/3zjJ6ZF.png) Seychelles (SC, 2000)
+
+![](https://i.imgur.com/hM2EKL8.png) Sudan (SD, 2000)
+
+![](https://i.imgur.com/tANG4tz.png) Sweden (SE, 2000)
+
+![](https://i.imgur.com/cdDyqHB.png) Scotland (SF, 2000)
+
+![](https://i.imgur.com/lbzDFam.png) Singapore (SG, 2000)
+
+![](https://i.imgur.com/lbzDFam.png) Slovenia (SI, 2000)
+
+![](https://i.imgur.com/JQZcykr.png) Slovakia (SK, 2000)
+
+![](https://i.imgur.com/7Ddb7NM.png) Sierra Leone (SL, 2000)
+
+![](https://i.imgur.com/y3saCZV.png) San Marino (SM, 2000)
+
+![](https://i.imgur.com/s1dCigO.png) Senegal (SN, 2000)
+
+![](https://i.imgur.com/x5dYKdw.png) Suriname (SR, 2000)
+
+![](https://i.imgur.com/F75hegP.png) Sao Tome and Principe (ST, 2000)
+
+![](https://i.imgur.com/F75hegP.png) El Salvador (SV, 2000)
+
+![](https://i.imgur.com/lvtSZxv.png) Syrian Arab Republic (SY, 2000)
+
+![](https://i.imgur.com/lvtSZxv.png) Swaziland (SZ, 2000)
