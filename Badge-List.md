@@ -373,3 +373,33 @@
 ![](https://i.imgur.com/lvtSZxv.png) Syrian Arab Republic (SY, 2000)
 
 ![](https://i.imgur.com/fDRXDSM.png) Swaziland (SZ, 2000)
+
+![](https://i.imgur.com/pXZkAy1.png) French Polynesia (TA, 2000)
+
+![](https://i.imgur.com/Tpz7AyB.png) Turks and Caicos Islands (TC, 2000)
+
+![](https://i.imgur.com/Nw9su0A.png) Chad (TD, 2000)
+
+![](https://i.imgur.com/zt8lIgN.png) Togo (TG, 2000)
+
+![](https://i.imgur.com/vN9BzSc.png) Thailand (TH, 2000)
+
+![](https://i.imgur.com/6f7qb7c.png) Tajikistan (TJ, 2000)
+
+![](https://i.imgur.com/h3YIsMh.png) Turkmenistan (TM, 2000)
+
+![](https://i.imgur.com/qxw3dsq.png) Tunisia (TN, 2000)
+
+![](https://i.imgur.com/WumYZwo.png) Tonga (TO, 2000)
+
+![](https://i.imgur.com/9r94BPD.png) Timor-Leste (TP, 2000)
+
+![](https://i.imgur.com/L85aOBN.png) Turkey (TR, 2000)
+
+![](https://i.imgur.com/irx69mT.png) Trinidad and Tobago (TT, 2000)
+
+![](https://i.imgur.com/RpNg8Sa.png) Tuvalu (TV, 2000)
+
+![](https://i.imgur.com/Tpz7AyB.png) Taiwan (TW, 2000)
+
+![](https://i.imgur.com/Cf1kuw4.png) Tanzania (TZ, 2000)
