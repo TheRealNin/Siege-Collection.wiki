@@ -354,7 +354,7 @@
 
 ![](https://i.imgur.com/lbzDFam.png) Singapore (SG, 2000)
 
-![](https://i.imgur.com/lbzDFam.png) Slovenia (SI, 2000)
+![](https://i.imgur.com/fOFQedy.png) Slovenia (SI, 2000)
 
 ![](https://i.imgur.com/JQZcykr.png) Slovakia (SK, 2000)
 
@@ -372,4 +372,4 @@
 
 ![](https://i.imgur.com/lvtSZxv.png) Syrian Arab Republic (SY, 2000)
 
-![](https://i.imgur.com/lvtSZxv.png) Swaziland (SZ, 2000)
+![](https://i.imgur.com/fDRXDSM.png) Swaziland (SZ, 2000)
