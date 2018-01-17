@@ -131,8 +131,6 @@
 
 ![](https://i.imgur.com/ooJFwvw.png) Transparent Gariom (gariom, 2000)
 
-![](https://i.imgur.com/HzIf6oQ.png) Black Gariom (gariom2, 2000)
-
 ![](https://i.imgur.com/DEMMhn9.png) Geisha Girl (geisha, 2000)
 
 ![](https://i.imgur.com/2vh44gc.png) Toon Ghost (ghost, 5000)
@@ -889,5 +887,7 @@
 ![](https://i.imgur.com/fHhu5ZL.png) Singularity (singularity, 2000)
 
 ![](https://i.imgur.com/h7qB9da.png) Sworn (sworn, 2000)
+
+![](https://i.imgur.com/uwJnT0K.png) Doge1 (doge1, 1000)
 
 ![](https://i.imgur.com/uwJnT0K.png) Doge1 (doge1, 1000)
