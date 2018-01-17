@@ -167,8 +167,6 @@
 
 ![](https://i.imgur.com/kkBnE7K.png) Kappa (kappa1, 10,000)
 
-![](https://i.imgur.com/hv53Vhg.png) Ken (ken, 2000)
-
 ![](https://i.imgur.com/yvjE3pd.png) kK_G (kK_G, 2000)
 
 ![](https://i.imgur.com/CedQEAj.png) Shovel Knight (knight, 5000)
@@ -891,3 +889,5 @@
 ![](https://i.imgur.com/HFrbwaF.png) LuckyFuckers Badge (lfbadge, 5000)
 
 ![](https://i.imgur.com/rZGZXNG.png) ENSL LuckyFuckers Team (lfteam, 10,000)
+
+![](https://i.imgur.com/hv53Vhg.png) Ken (ken, 2000)
