@@ -11,8 +11,6 @@
 
 ![](https://i.imgur.com/8PU17AJ.png) Kangaroo (AUSNS2ROO1, 2000)
 
-![](https://i.imgur.com/aXcH33O.png) PAX 2012 (badge_pax2012, 200,000)
-
 ![](https://i.imgur.com/DJeMqBs.png) Gorge Love (Bani3, 10,000)
 
 ![](https://i.imgur.com/XvRLMgR.png) Hydra (Bani4, 5000)
@@ -165,8 +163,6 @@
 
 ![](https://i.imgur.com/obRmA6t.png) Green Bug (greenbug1, 2000)
 
-![](https://i.imgur.com/nopTYbt.png) Hulk (halk, 2000)
-
 ![](https://i.imgur.com/0KYxqzl.png) Heart (heart 5000)
 
 ![](https://i.imgur.com/NzsnfXt.png) Hello Kitty (hellokitty, 2000)
@@ -217,25 +213,7 @@
 
 ![](https://i.imgur.com/Yz2bdUs.png) Mimic (mimic, 2000)
 
-![](https://i.imgur.com/19k8fJC.png) Mod (mod, 50,000)
-
-![](https://i.imgur.com/y44TFxf.png) Mouse (mouse, 5000)
-
-![](https://i.imgur.com/oMIcgCb.png) Right Arrow (next, 5000)
-
-![](https://i.imgur.com/sjV5LBM.png) Nos Armory (nos_armory, 2000)
-
-![](https://i.imgur.com/1UfvK8n.png) Nos Command (nos_command, 2000)
-
-![](https://i.imgur.com/mKCMnLm.png) Nos Hive (nos_minihive, 2000)
-
-![](https://i.imgur.com/U79r1j9.png) Nos Mine (nos_minimine, 2000)
-
-![](https://i.imgur.com/J7yK1Bp.png) Nos Offence Chamber (nos_minioc, 2000)
-
-![](https://i.imgur.com/7y7Orbi.png) Nos Pirate (nos_pirate, 2000)
-
-![](https://i.imgur.com/rqYAOUD.png) Nos SystemOp Blue (nos_sysopblue, 10,000)
+![](https://i.imgur.com/19k8fJC.png) Mod (mod, 50,000)://i.imgur.com/rqYAOUD.png) Nos SystemOp Blue (nos_sysopblue, 10,000)
 
 ![](https://i.imgur.com/uW8RHGX.png) Nos SystemOp Green (nos_sysopgreen, 10,000)
 
@@ -261,8 +239,6 @@
 
 ![](https://i.imgur.com/F4tgLx5.png) Patrick (patrick, 2000)
 
-![](https://i.imgur.com/FLmETsu.png) PAX 2012 (pax2012, 200,000)
-
 ![](https://i.imgur.com/2HnTf7u.png) Racist Cartoon Freg (pepe, 50,000)
 
 ![](https://i.imgur.com/CkrgUMx.png) Peter (peter, 2000)
@@ -270,8 +246,6 @@
 ![](https://i.imgur.com/xZuPrJW.png) Phoenix (phonix, 2000)
 
 ![](https://i.imgur.com/Oe4g551.png) Pig (pig1, 2000)
-
-![](https://i.imgur.com/YyniOrS.png) Pig Smile (pigsmile, 2000)
 
 ![](https://i.imgur.com/hCLTvwP.png) Pistol (pistol, 5000)
 
@@ -298,10 +272,6 @@
 ![](https://i.imgur.com/OxhOMU1.png) Android (robot, 5000)
 
 ![](https://i.imgur.com/4fM2jiV.png) Duck (rookie, 2000)
-
-![](https://i.imgur.com/ReQB4Ly.png) Rust Logo (rust, 2000)
-
-![](https://i.imgur.com/hl72Aus.png) Lettuce (salade, 2000)
 
 ![](https://i.imgur.com/BLrQoQK.png) Salt (salt, salt2, salt3, salt4; 2000, 4000, 8000, 16,000)
 
@@ -361,17 +331,11 @@
 
 ![](https://i.imgur.com/z2F2YTh.png) Steam Veteran (steam_Veteran, 10,000)
 
-![](https://i.imgur.com/P0liLpf.png) Superman (superman, 2000)
-
-![](https://i.imgur.com/gKtRDpJ.png) Viking (swedishviking, 2000)
-
 ![](https://i.imgur.com/Y2yMl56.png) Sword (swordrank1, 5000)
 
 ![](https://i.imgur.com/veJ820i.png) Crossed Swords (swordrank2, 10,000)
 
 ![](https://i.imgur.com/h7qB9da.png) Sworn (sworn, 2000)
-
-![](https://i.imgur.com/MQdb85m.png) Team Littlebadge (Team_Littlebadge, 2000)
 
 ![](https://i.imgur.com/rakWy1z.png) Thor's Hammer (thor, 2000)
 
@@ -393,8 +357,6 @@
 
 ![](https://i.imgur.com/P5M5kSd.png) Deadpool (venator, 2000)
 
-![](https://i.imgur.com/86EOqSd.png) Wario (wario, 2000)
-
 ![](https://i.imgur.com/lwlpzeZ.png) World Championship 2013 Gold (wc2013_gold, 200,000)
 
 ![](https://i.imgur.com/2mOSIST.png) World Championship 2013 Shadow (wc2013_shadow, 500,000)
@@ -411,15 +373,70 @@
 
 ![](https://i.imgur.com/CXonOMx.png) Red Wrench (wrench_red, 5000)
 
-![](https://i.imgur.com/iXwI2RM.png) Polar Bear (xxourspolairexx, 2000)
-
 ![](https://i.imgur.com/DvUlcOf.png) Yoda (yoda, 5000)
 
 ![](https://i.imgur.com/1yaFkwS.png) Rolling Stones (zip, 5000)
 
 
+### Available Flags
 
-### Flags
+![](https://i.imgur.com/JoDydQR.png) Antarctica (AQ, 2000)
+
+![](https://i.imgur.com/HxE9gNk.png) Australia (AU, 2000)
+
+![](https://i.imgur.com/SUCi1Xv.png) Belgium (BE, 2000)
+
+![](https://i.imgur.com/GJmZZDz.png) Brazil (BR, 2000)
+
+![](https://i.imgur.com/ICpdQmQ.png) Canada (CA, 2000)
+
+![](https://i.imgur.com/96VIVIk.png) Switzerland (CH, 2000)
+
+![](https://i.imgur.com/EdxCPd3.png) Germany (DE, 2000)
+
+![](https://i.imgur.com/aLPzwVl.png) England (EN, 2000)
+
+![](https://i.imgur.com/spblT4Q.png) Spain (ES, 2000)
+
+![](https://i.imgur.com/xK67Wcp.png) European Union (EU, 2000)
+
+![](https://i.imgur.com/ihNkpzX.png) France (FR, 2000)
+
+![](https://i.imgur.com/8AGmiXt.png) India (IN, 2000)
+
+![](https://i.imgur.com/qKqBann.png) Japan (JP, 2000)
+
+![](https://i.imgur.com/eX2wFhU.png) Democratic People's Republic of Korea (KN, 2000)
+
+![](https://i.imgur.com/aw8gtcL.png) Korea (KR, 2000)
+
+![](https://i.imgur.com/j3KHTWg.png) Mexico (MX, 2000)
+
+![](https://i.imgur.com/G96Az8b.png) NATO (NATO, 2000)
+
+![](https://i.imgur.com/XaOtdgj.png) New Zealand (NZ, 2000)
+
+![](https://i.imgur.com/Y3LWXVN.png) Romania (RO, 2000)
+
+![](https://i.imgur.com/RGgzCjw.png) Russian Federation (RU, 2000)
+
+![](https://i.imgur.com/cdDyqHB.png) Scotland (SF, 2000)
+
+![](https://i.imgur.com/2xSEvpL.png) Ukraine (UA, 2000)
+
+![](https://i.imgur.com/iOKEkp0.png) Uganda (UG, 2000)
+
+![](https://i.imgur.com/nSJNUOl.png) United Kingdom (UK, 2000)
+
+![](https://i.imgur.com/eSFnN8D.png) United Nations (UNO, 2000)
+
+![](https://i.imgur.com/7vKCP8Y.png) United States of America (US, 2000)
+
+![](https://i.imgur.com/2zAYuFk.png) Wales (WL, 2000)
+
+
+
+### Other Flags
 
 ![](https://i.imgur.com/s9FwpWh.png) Andorra (AD, 2000) 
 
@@ -439,15 +456,11 @@
 
 ![](https://i.imgur.com/lnBFa5r.png) Angola (AO, 2000)
 
-![](https://i.imgur.com/JoDydQR.png) Antarctica (AQ, 2000)
-
 ![](https://i.imgur.com/XjZkK3u.png) Argentina (AR, 2000)
 
 ![](https://i.imgur.com/42TDbZ0.png) American Samoa (AS, 2000)
 
 ![](https://i.imgur.com/mwaddma.png) Austria (AT, 2000)
-
-![](https://i.imgur.com/HxE9gNk.png) Australia (AU, 2000)
 
 ![](https://i.imgur.com/HOufVqP.png) Aruba (AW, 2000)
 
@@ -458,8 +471,6 @@
 ![](https://i.imgur.com/HuvfNDT.png) Barbados (BB, 2000)
 
 ![](https://i.imgur.com/V1o4PmK.png) Bangladesh (BD, 2000)
-
-![](https://i.imgur.com/SUCi1Xv.png) Belgium (BE, 2000)
 
 ![](https://i.imgur.com/vyhCZnN.png) Burkina Faso (BF, 2000)
 
@@ -477,8 +488,6 @@
 
 ![](https://i.imgur.com/K6MYW8o.png) Bolivia (BO, 2000)
 
-![](https://i.imgur.com/GJmZZDz.png) Brazil (BR, 2000)
-
 ![](https://i.imgur.com/aNovORb.png) Bahamas (BS, 2000)
 
 ![](https://i.imgur.com/1sdxTax.png) Bhutan (BT, 2000)
@@ -489,15 +498,11 @@
 
 ![](https://i.imgur.com/Qer6Nh5.png) Belize (BZ, 2000)
 
-![](https://i.imgur.com/ICpdQmQ.png) Canada (CA, 2000)
-
 ![](https://i.imgur.com/0Gq7GgN.png) Democratic Republic of the Congo (CD, 2000)
 
 ![](https://i.imgur.com/1fGVkA0.png) Central African Republic (CF, 2000)
 
 ![](https://i.imgur.com/vBmcGTA.png) Republic of the Congo (CG, 2000)
-
-![](https://i.imgur.com/96VIVIk.png) Switzerland (CH, 2000)
 
 ![](https://i.imgur.com/K24465O.png) Côte d'Ivoire (CI, 2000)
 
@@ -521,8 +526,6 @@
 
 ![](https://i.imgur.com/9T4hOoG.png) Czech Republic (CZ, 2000)
 
-![](https://i.imgur.com/EdxCPd3.png) Germany (DE, 2000)
-
 ![](https://i.imgur.com/7nS86ge.png) Djibouti (DJ, 2000)
 
 ![](https://i.imgur.com/UZudDws.png) Denmark (DK, 2000)
@@ -539,15 +542,9 @@
 
 ![](https://i.imgur.com/V5iJinN.png) Egypt (EG, 2000)
 
-![](https://i.imgur.com/aLPzwVl.png) England (EN, 2000)
-
 ![](https://i.imgur.com/W83u8au.png) Eritrea (ER, 2000)
 
-![](https://i.imgur.com/spblT4Q.png) Spain (ES, 2000)
-
 ![](https://i.imgur.com/yOhQ4vN.png) Ethiopia (ET, 2000)
-
-![](https://i.imgur.com/xK67Wcp.png) European Union (EU, 2000)
 
 ![](https://i.imgur.com/YJMrZrw.png) Finland (FI, 2000)
 
@@ -556,8 +553,6 @@
 ![](https://i.imgur.com/RAjJJ79.png) Federated States of Micronesia (FM, 2000)
 
 ![](https://i.imgur.com/BIcEsTB.png) Faroe Islands (FO, 2000)
-
-![](https://i.imgur.com/ihNkpzX.png) France (FR, 2000)
 
 ![](https://i.imgur.com/ro3r3sp.png) Gabon (GA, 2000)
 
@@ -601,8 +596,6 @@
 
 ![](https://i.imgur.com/utR3iN5.png) Israel (IL, 2000)
 
-![](https://i.imgur.com/8AGmiXt.png) India (IN, 2000)
-
 ![](https://i.imgur.com/i3NPcP6.png) Iraq (IQ, 2000)
 
 ![](https://i.imgur.com/Bd62lXp.png) Iran (IR, 2000)
@@ -617,8 +610,6 @@
 
 ![](https://i.imgur.com/o4zAuGO.png) Jordan (JO, 2000)
 
-![](https://i.imgur.com/qKqBann.png) Japan (JP, 2000)
-
 ![](https://i.imgur.com/IfWmTjb.png) Kenya (KE, 2000)
 
 ![](https://i.imgur.com/jFb9JSg.png) Kyrgyzstan (KG, 2000)
@@ -628,10 +619,6 @@
 ![](https://i.imgur.com/SZJLnWa.png) Kiribati (KI, 2000)
 
 ![](https://i.imgur.com/CBNZIjs.png) Comoros (KM, 2000)
-
-![](https://i.imgur.com/eX2wFhU.png) Democratic People's Republic of Korea (KN, 2000)
-
-![](https://i.imgur.com/aw8gtcL.png) Korea (KR, 2000)
 
 ![](https://i.imgur.com/uiVBAse.png) Kuwait (KW, 2000)
 
@@ -693,15 +680,11 @@
 
 ![](https://i.imgur.com/u54wQa9.png) Malawi (MW, 2000)
 
-![](https://i.imgur.com/j3KHTWg.png) Mexico (MX, 2000)
-
 ![](https://i.imgur.com/YsA8Uv2.png) Malaysia (MY, 2000)
 
 ![](https://i.imgur.com/6fmRONJ.png) Mozambique (MZ, 2000)
 
 ![](https://i.imgur.com/Vml8iRO.png) Namibia (NA, 2000)
-
-![](https://i.imgur.com/G96Az8b.png) NATO (NATO, 2000)
 
 ![](https://i.imgur.com/GquVGba.png) Niger (NE, 2000)
 
@@ -718,8 +701,6 @@
 ![](https://i.imgur.com/dkTUfax.png) Nauru (NR, 2000)
 
 ![](https://i.imgur.com/t0R0c9d.png) Saint Kitts and Nevis (NV, 2000)
-
-![](https://i.imgur.com/XaOtdgj.png) New Zealand (NZ, 2000)
 
 ![](https://i.imgur.com/tJY8035.png) Oman (OM, 2000)
 
@@ -747,11 +728,7 @@
 
 ![](https://i.imgur.com/3pJxhBQ.png) Qatar (QA, 2000)
 
-![](https://i.imgur.com/Y3LWXVN.png) Romania (RO, 2000)
-
 ![](https://i.imgur.com/Mo0sDeo.png) Serbia (RS, 2000)
-
-![](https://i.imgur.com/RGgzCjw.png) Russian Federation (RU, 2000)
 
 ![](https://i.imgur.com/Fiymw4Z.png) Rwanda (RW, 2000)
 
@@ -764,8 +741,6 @@
 ![](https://i.imgur.com/hM2EKL8.png) Sudan (SD, 2000)
 
 ![](https://i.imgur.com/tANG4tz.png) Sweden (SE, 2000)
-
-![](https://i.imgur.com/cdDyqHB.png) Scotland (SF, 2000)
 
 ![](https://i.imgur.com/lbzDFam.png) Singapore (SG, 2000)
 
@@ -819,16 +794,6 @@
 
 ![](https://i.imgur.com/Cf1kuw4.png) Tanzania (TZ, 2000)
 
-![](https://i.imgur.com/2xSEvpL.png) Ukraine (UA, 2000)
-
-![](https://i.imgur.com/iOKEkp0.png) Uganda (UG, 2000)
-
-![](https://i.imgur.com/nSJNUOl.png) United Kingdom (UK, 2000)
-
-![](https://i.imgur.com/eSFnN8D.png) United Nations (UNO, 2000)
-
-![](https://i.imgur.com/7vKCP8Y.png) United States of America (US, 2000)
-
 ![](https://i.imgur.com/KES3KmC.png) Uruguay (UY, 2000)
 
 ![](https://i.imgur.com/Wh77A96.png) Uzbekistan (UZ, 2000)
@@ -844,8 +809,6 @@
 ![](https://i.imgur.com/xVH9zih.png) Viet Nam (VN, 2000)
 
 ![](https://i.imgur.com/934VWBd.png) Samoa (WA, 2000)
-
-![](https://i.imgur.com/2zAYuFk.png) Wales (WL, 2000)
 
 ![](https://i.imgur.com/4wFUUBy.png) Yemen (YE, 2000)
 
@@ -890,3 +853,41 @@
 ![](https://i.imgur.com/jyn6Ka8.png) Rrf (rrf, 2000)
 
 ![](https://i.imgur.com/igP6r8S.png) ZM (ZMH, 2000)
+
+![](https://i.imgur.com/86EOqSd.png) Wario (wario, 2000)
+
+![](https://i.imgur.com/iXwI2RM.png) Polar Bear (xxourspolairexx, 2000)
+
+![](https://i.imgur.com/gKtRDpJ.png) Viking (swedishviking, 2000)
+
+![](https://i.imgur.com/P0liLpf.png) Superman (superman, 2000)
+
+![](https://i.imgur.com/hl72Aus.png) Lettuce (salade, 2000)
+
+![](https://i.imgur.com/hl72Aus.png) Lettuce (salade, 2000)
+
+![](https://i.imgur.com/YyniOrS.png) Pig Smile (pigsmile, 2000)
+
+![](https://i.imgur.com/sjV5LBM.png) Nos Armory (nos_armory, 2000)
+
+![](https://i.imgur.com/1UfvK8n.png) Nos Command (nos_command, 2000)
+
+![](https://i.imgur.com/mKCMnLm.png) Nos Hive (nos_minihive, 2000)
+
+![](https://i.imgur.com/U79r1j9.png) Nos Mine (nos_minimine, 2000)
+
+![](https://i.imgur.com/J7yK1Bp.png) Nos Offence Chamber (nos_minioc, 2000)
+
+![](https://i.imgur.com/7y7Orbi.png) Nos Pirate (nos_pirate, 2000)
+
+![](https://i.imgur.com/MQdb85m.png) Team Littlebadge (Team_Littlebadge, 2000)
+
+![](https://i.imgur.com/y44TFxf.png) Mouse (mouse, 5000)
+
+![](https://i.imgur.com/aXcH33O.png) PAX 2012 (badge_pax2012, 200,000)
+
+![](https://i.imgur.com/FLmETsu.png) PAX 2012 (pax2012, 200,000)
+
+![](https://i.imgur.com/oMIcgCb.png) Right Arrow (next, 5000)
+
+![](https://i.imgur.com/nopTYbt.png) Hulk (halk, 2000)
