@@ -109,15 +109,9 @@
 
 ![](https://i.imgur.com/BRtmsfA.png) ENSL (ensl, 2000)
 
-![](https://i.imgur.com/qARQQgo.png) ENSL Admin (ensl_admin, 50,000)
-
 ![](https://i.imgur.com/Wk23e0d.png) Blue Wrench (ensl_blue, 5000)
 
 ![](https://i.imgur.com/8WEbWiy.png) Red Wrench (ensl_red, 5000)
-
-![](https://i.imgur.com/53dPovH.png) ENSL Staff (ensl_staff, 10,000)
-
-![](https://i.imgur.com/txTHBxJ.png) ENSL Winner 2016 (enssl, 5000)
 
 ![](https://i.imgur.com/epGcPrs.png) Exo (exo, exo2, exo3; 2000, 4000, 6000)
 
@@ -893,3 +887,9 @@
 ![](https://i.imgur.com/oMIcgCb.png) Right Arrow (next, 5000)
 
 ![](https://i.imgur.com/nopTYbt.png) Hulk (halk, 2000)
+
+![](https://i.imgur.com/qARQQgo.png) ENSL Admin (ensl_admin, 50,000)
+
+![](https://i.imgur.com/53dPovH.png) ENSL Staff (ensl_staff, 10,000)
+
+![](https://i.imgur.com/txTHBxJ.png) ENSL Winner 2016 (enssl, 5000)
