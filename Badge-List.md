@@ -1,6 +1,32 @@
 # Siege Badges 
 **_[Badge] Name (badge code, price)_**
 
+![](https://i.imgur.com/Uy78NyT.png) Admin (admin, 200,000)
+
+![](https://i.imgur.com/hUT2yPt.png) Aigle (aigle, 5000)
+
+![](https://i.imgur.com/9NaGfdS.png) Allin (allin, 1000)
+
+![](https://i.imgur.com/AwIRNBd.png) Angel Wings (angelwing1, 5000)
+
+![](https://i.imgur.com/4XQ5ND2.png) Australian NS2 Logo (AUSNS2LOGO1, 2000)
+
+![](https://i.imgur.com/8PU17AJ.png) Kangaroo (AUSNS2ROO1, 2000)
+
+![](https://i.imgur.com/aXcH33O.png) PAX 2012 (badge_pax2012, 500,000)
+
+![](https://i.imgur.com/DJeMqBs.png) Gorge Love (Bani3, 10,000)
+
+![](https://i.imgur.com/XvRLMgR.png) Hydra (Bani4, 5000)
+
+![](https://i.imgur.com/9fe7t4j.png) Bart (bart, 2000)
+
+![](https://i.imgur.com/efoXEOF.png) Batman (batman, 5000)
+
+![](https://i.imgur.com/5JduAuo.png) Bob the Builder (bob, 5000)
+
+
+
 
 ### Flags
 
