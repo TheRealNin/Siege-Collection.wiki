@@ -21,7 +21,7 @@
 
 ![](https://i.imgur.com/9fe7t4j.png) Bart (bart, 2000)
 
-![](https://i.imgur.com/efoXEOF.png) Batman (batman, 5000)
+![](https://i.imgur.com/efoXEOF.png) Batman (batman, 2000)
 
 ![](https://i.imgur.com/5JduAuo.png) Bob the Builder (bob, 5000)
 
@@ -51,7 +51,7 @@
 
 ![](https://i.imgur.com/Muc6MT1.png) Caterpillar (Caterpillar1, 1000)
 
-![](https://i.imgur.com/LtphUd6.png) Catwoman (catwoman, 5000)
+![](https://i.imgur.com/LtphUd6.png) Catwoman (catwoman, 2000)
 
 ![](https://i.imgur.com/OkCZtY1.png) Chicken wing (Chicken wing, 1000)
 
@@ -107,11 +107,11 @@
 
 ![](https://i.imgur.com/Ys0f6a2.png) Silver Diamond (dmd_silver, 5000)
 
-![](https://i.imgur.com/uwJnT0K.png) Low Tier Doge (doge1, 1000)
+![](https://i.imgur.com/uwJnT0K.png) Doge1 (doge1, 1000)
 
-![](https://i.imgur.com/DqleWg9.png) Mid Tier Doge (doge2, 2000)
+![](https://i.imgur.com/DqleWg9.png) Doge2 (doge2, 2000)
 
-![](https://i.imgur.com/BLyQxi7.png) High Tier Doge (doge3, 5000)
+![](https://i.imgur.com/BLyQxi7.png) Doge3 (doge3, 2000)
 
 ![](https://i.imgur.com/yxGrdwm.png) Down Arrow / Blue V (down, 5000)
 
@@ -121,7 +121,71 @@
 
 ![](https://i.imgur.com/NzI5kqS.png) Game Controller (dskor_a, 5000)
 
+![](https://i.imgur.com/BRtmsfA.png) ENSL (ensl, 2000)
 
+![](https://i.imgur.com/qARQQgo.png) ENSL Admin (ensl_admin, 50,000)
+
+![](https://i.imgur.com/Wk23e0d.png) Blue Wrench (ensl_blue, 5000)
+
+![](https://i.imgur.com/8WEbWiy.png) Red Wrench (ensl_red, 5000)
+
+![](https://i.imgur.com/53dPovH.png) ENSL Staff (ensl_staff, 10,000)
+
+![](https://i.imgur.com/txTHBxJ.png) ENSL Winner 2016 (enssl, 5000)
+
+![](https://i.imgur.com/epGcPrs.png) Exo (exo, exo2, exo3; 2000, 4000, 8000)
+
+![](https://i.imgur.com/AzbEdlS.png) Feels (feels, 5000)
+
+![](https://i.imgur.com/9KYSccF.png) Finger (finger, finger2, finger3; 2000, 4000, 8000)
+
+![](https://i.imgur.com/pUTDeFP.png) Fire (fire, 5000)
+
+![](https://i.imgur.com/1IUT8gL.png) Firestorm (firestorm, 5000)
+
+![](https://i.imgur.com/zRBsTel.png) frSf (frSf, 1000)
+
+![](https://i.imgur.com/x9q5tdA.png) Blue Babbler (game_tier1_blue, 1000)
+
+![](https://i.imgur.com/L4VmASx.png) Silver Babbler (game_tier2_silver, 2000)
+
+![](https://i.imgur.com/ICfH4C0.png) Gold Babbler (game_tier3_gold, 4000)
+
+![](https://i.imgur.com/9Rk9QHJ.png) Diamond Babbler (game_tier4_diamond, 8000)
+
+![](https://i.imgur.com/EldF0Ox.png) Shadow Babbler (game_tier5_shadow, 16,000)
+
+![](https://i.imgur.com/kVmZ2RM.png) Onos Babbler (game_tier6_onos, 32,000)
+
+![](https://i.imgur.com/eMKUitI.png) Insider Badge (game_tier7_Insider, 64,000)
+
+![](https://i.imgur.com/ZdbsxK8.png) Game Director Badge (game_tier8_GameDirector, 128,000)
+
+![](https://i.imgur.com/ooJFwvw.png) Transparent Gariom (gariom, 2000)
+
+![](https://i.imgur.com/HzIf6oQ.png) Black Background Gariom (gariom2, 2000)
+
+![](https://i.imgur.com/DEMMhn9.png) Geisha Girl (geisha, 2000)
+
+![](https://i.imgur.com/2vh44gc.png) Toon Ghost (ghost, 5000)
+
+![](https://i.imgur.com/dRXXGcy.png) Clip Art Ghost (ghost1, 2000)
+
+![](https://i.imgur.com/mNIkB9R.png) Gladiator (gladiator, 2000)
+
+![](https://i.imgur.com/7oRd9Qr.png) Gold Metal (gold, 10,000)
+
+![](https://i.imgur.com/V3Bcfjb.png) Homer (gomer, 2000)
+
+![](https://i.imgur.com/Ma5aI7X.png) Grandpa Lou (grandpalou, 2000)
+
+![](https://i.imgur.com/obRmA6t.png) Green Bug (greenbug1, 2000)
+
+![](https://i.imgur.com/nopTYbt.png) Hulk (halk, 2000)
+
+![](https://i.imgur.com/0KYxqzl.png) Heart (heart 5000)
+
+![](https://i.imgur.com/NzsnfXt.png) Hello Kitty (hellokitty, 2000)
 
 
 ### Flags
