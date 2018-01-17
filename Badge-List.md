@@ -213,7 +213,9 @@
 
 ![](https://i.imgur.com/Yz2bdUs.png) Mimic (mimic, 2000)
 
-![](https://i.imgur.com/19k8fJC.png) Mod (mod, 50,000)://i.imgur.com/rqYAOUD.png) Nos SystemOp Blue (nos_sysopblue, 10,000)
+![](https://i.imgur.com/19k8fJC.png) Mod (mod, 50,000)
+
+![](https://i.imgur.com/rqYAOUD.png ) Nos SystemOp Blue (nos_sysopblue, 10,000)
 
 ![](https://i.imgur.com/uW8RHGX.png) Nos SystemOp Green (nos_sysopgreen, 10,000)
 
