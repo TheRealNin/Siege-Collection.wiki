@@ -199,8 +199,6 @@
 
 ![](https://i.imgur.com/BLrQoQK.png) Salt (salt, salt2, salt3, salt4; 2000, 4000, 6000, 8000)
 
-![](https://i.imgur.com/xwo8OuN.png) Doubloons and Crossbones (scurvy, 2000)
-
 ![](https://i.imgur.com/l7kVjnb.png) Happy Merchant (shlomo, 10,000)
 
 ![](https://i.imgur.com/JT5tW4y.png) Silver Medal (silver, 5000)
@@ -891,3 +889,5 @@
 ![](https://i.imgur.com/iyq11Ax.png) Red Panda (redpanda, 2000)
 
 ![](https://i.imgur.com/2EHYIbJ.png) Lemur (hycks, 2000)
+
+![](https://i.imgur.com/xwo8OuN.png) Doubloons and Crossbones (scurvy, 2000)
