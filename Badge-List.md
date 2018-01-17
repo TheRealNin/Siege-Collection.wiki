@@ -426,8 +426,6 @@
 
 ![](https://i.imgur.com/2xSEvpL.png) Ukraine (UA, 2000)
 
-![](https://i.imgur.com/iOKEkp0.png) Uganda (UG, 2000)
-
 ![](https://i.imgur.com/nSJNUOl.png) United Kingdom (UK, 2000)
 
 ![](https://i.imgur.com/eSFnN8D.png) United Nations (UNO, 2000)
@@ -795,6 +793,8 @@
 ![](https://i.imgur.com/Tpz7AyB.png) Taiwan (TW, 2000)
 
 ![](https://i.imgur.com/Cf1kuw4.png) Tanzania (TZ, 2000)
+
+![](https://i.imgur.com/iOKEkp0.png) Uganda (UG, 2000)
 
 ![](https://i.imgur.com/KES3KmC.png) Uruguay (UY, 2000)
 
