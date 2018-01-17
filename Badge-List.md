@@ -153,8 +153,6 @@
 
 ![](https://i.imgur.com/tlegrC2.png) Mario Mushroom (mario1, 5000)
 
-![](https://i.imgur.com/9JvjdxF.png) Marvin the Martian (marvin1, 2000)
-
 ![](https://i.imgur.com/Yz2bdUs.png) Mimic (mimic, 2000)
 
 ![](https://i.imgur.com/rqYAOUD.png ) Nos SystemOp Blue (nos_sysopblue, 10,000)
@@ -891,3 +889,5 @@
 ![](https://i.imgur.com/MDolo66.png) Unknown (UKN, 2000)
 
 ![](https://i.imgur.com/mNIkB9R.png) Gladiator (gladiator, 2000)
+
+![](https://i.imgur.com/9JvjdxF.png) Marvin the Martian (marvin1, 2000)
