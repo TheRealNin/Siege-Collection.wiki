@@ -1,7 +1,7 @@
 # Siege Badges 
 **_[Badge] Name (badge code, price)_**
 
-![](https://i.imgur.com/Uy78NyT.png) Admin (admin, 200,000)
+![](https://i.imgur.com/Uy78NyT.png) Admin (admin, 100,000)
 
 ![](https://i.imgur.com/hUT2yPt.png) Aigle (aigle, 5000)
 
@@ -13,7 +13,7 @@
 
 ![](https://i.imgur.com/8PU17AJ.png) Kangaroo (AUSNS2ROO1, 2000)
 
-![](https://i.imgur.com/aXcH33O.png) PAX 2012 (badge_pax2012, 500,000)
+![](https://i.imgur.com/aXcH33O.png) PAX 2012 (badge_pax2012, 200,000)
 
 ![](https://i.imgur.com/DJeMqBs.png) Gorge Love (Bani3, 10,000)
 
@@ -43,13 +43,33 @@
 
 ![](https://i.imgur.com/FHpwGuS.png) Calamity Gaming Light (calamitygaming, 1000)
 
-![](https://i.imgur.com/4EFUgko.png) Calamity Gaming 2 (calamitygaming2, 1000)
+![](https://i.imgur.com/4EFUgko.png) Calamity Gaming Dark (calamitygaming2, 1000)
 
 ![](https://i.imgur.com/5gNZgZB.png) Calculator (calc, 5000)
 
 ![](https://i.imgur.com/3mx4LUh.png) Carrot (carrot, 2000)
 
 ![](https://i.imgur.com/Muc6MT1.png) Caterpillar (Caterpillar1, 2000)
+
+![](https://i.imgur.com/LtphUd6.png) Catwoman (catwoman, 5000)
+
+![](https://i.imgur.com/OkCZtY1.png) Chicken wing (Chicken wing, 2000)
+
+![](https://i.imgur.com/DUQ32UF.png) Chocobo (chocobo1, 5000)
+
+![](https://i.imgur.com/Hq0IOUQ.png) NS2 Claw Marks (clawmarks, 5000)
+
+![](https://i.imgur.com/M78h2oQ.png) Clover (clover, 5000)
+
+![](https://i.imgur.com/WkNq1dx.png) Cockatiel (cockatiel, 2000)
+
+![](https://i.imgur.com/F9Dww7A.png) Vanilla Commander Badge (commander, 50,000)
+
+![](https://i.imgur.com/QUzHmK1.png) Community Development Team (community_dev, 500,000)
+
+![](https://i.imgur.com/XJ01mDY.png) Constellation (constellation, 200,000)
+
+![](https://i.imgur.com/D2NbVRj.png) Cow (cow1, 5000)
 
 
 
