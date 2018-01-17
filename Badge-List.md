@@ -335,14 +335,6 @@
 
 ![](https://i.imgur.com/P5M5kSd.png) Deadpool (venator, 2000)
 
-![](https://i.imgur.com/lwlpzeZ.png) World Championship 2013 Gold (wc2013_gold, 200,000)
-
-![](https://i.imgur.com/2mOSIST.png) World Championship 2013 Shadow (wc2013_shadow, 500,000)
-
-![](https://i.imgur.com/o4XwPI6.png) World Championship 2013 Silver (wc2013_silver, 100,000)
-
-![](https://i.imgur.com/EckHkfq.png) World Championship 2013 Supporter (wc2013_supporter, 50,000)
-
 ![](https://i.imgur.com/UB7tR8C.png) Weed (weed, weed1, weed2, weed3, weed4, weed5, weed6, weed7, weed8, weed9; 2000, 4000, 6000, 8000, 10,000, 12,000, 14,000, 16,000, 18,000, 20,000)
 
 ![](https://i.imgur.com/EkeYsWu.png) Welder (welder, 5000)
@@ -891,3 +883,11 @@
 ![](https://i.imgur.com/uwJnT0K.png) Doge1 (doge1, 1000)
 
 ![](https://i.imgur.com/uwJnT0K.png) Doge1 (doge1, 1000)
+
+![](https://i.imgur.com/lwlpzeZ.png) World Championship 2013 Gold (wc2013_gold, 200,000)
+
+![](https://i.imgur.com/2mOSIST.png) World Championship 2013 Shadow (wc2013_shadow, 500,000)
+
+![](https://i.imgur.com/o4XwPI6.png) World Championship 2013 Silver (wc2013_silver, 100,000)
+
+![](https://i.imgur.com/EckHkfq.png) World Championship 2013 Supporter (wc2013_supporter, 50,000)
