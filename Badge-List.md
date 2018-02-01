@@ -133,7 +133,7 @@
 
 ![](https://i.imgur.com/eCDe0fX.png) Super Effective S (ItsSuperEffective, 2000)
 
-![](https://i.imgur.com/FllcWt5.png) Grenade Launcher (jons_nightmare, 5000)
+![](https://i.imgur.com/FllcWt5.png) Jon's Worst Nightmare (jons_nightmare, 5000)
 
 ![](https://i.imgur.com/kkBnE7K.png) Kappa (kappa1, 10,000)
 
