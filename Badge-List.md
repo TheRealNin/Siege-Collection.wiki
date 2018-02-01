@@ -274,443 +274,443 @@
 
 ### Available Flags
 
-![](https://i.imgur.com/HxE9gNk.png) Australia (AU, 2000)
+![](https://i.imgur.com/HxE9gNk.png) Australia (AU, 1000)
 
-![](https://i.imgur.com/SUCi1Xv.png) Belgium (BE, 2000)
+![](https://i.imgur.com/SUCi1Xv.png) Belgium (BE, 1000)
 
-![](https://i.imgur.com/GJmZZDz.png) Brazil (BR, 2000)
+![](https://i.imgur.com/GJmZZDz.png) Brazil (BR, 1000)
 
-![](https://i.imgur.com/ICpdQmQ.png) Canada (CA, 2000)
+![](https://i.imgur.com/ICpdQmQ.png) Canada (CA, 1000)
 
-![](https://i.imgur.com/96VIVIk.png) Switzerland (CH, 2000)
+![](https://i.imgur.com/96VIVIk.png) Switzerland (CH, 1000)
 
-![](https://i.imgur.com/aaX9FVC.png) China (CN, 2000)
+![](https://i.imgur.com/aaX9FVC.png) China (CN, 1000)
 
-![](https://i.imgur.com/EdxCPd3.png) Germany (DE, 2000)
+![](https://i.imgur.com/EdxCPd3.png) Germany (DE, 1000)
 
-![](https://i.imgur.com/spblT4Q.png) Spain (ES, 2000)
+![](https://i.imgur.com/spblT4Q.png) Spain (ES, 1000)
 
-![](https://i.imgur.com/xK67Wcp.png) European Union (EU, 2000)
+![](https://i.imgur.com/xK67Wcp.png) European Union (EU, 1000)
 
-![](https://i.imgur.com/ihNkpzX.png) France (FR, 2000)
+![](https://i.imgur.com/ihNkpzX.png) France (FR, 1000)
 
-![](https://i.imgur.com/8AGmiXt.png) India (IN, 2000)
+![](https://i.imgur.com/8AGmiXt.png) India (IN, 1000)
 
-![](https://i.imgur.com/qKqBann.png) Japan (JP, 2000)
+![](https://i.imgur.com/qKqBann.png) Japan (JP, 1000)
 
-![](https://i.imgur.com/eX2wFhU.png) Democratic People's Republic of Korea (KN, 2000)
+![](https://i.imgur.com/eX2wFhU.png) Democratic People's Republic of Korea (KN, 1000)
 
-![](https://i.imgur.com/aw8gtcL.png) Korea (KR, 2000)
+![](https://i.imgur.com/aw8gtcL.png) Korea (KR, 1000)
 
-![](https://i.imgur.com/j3KHTWg.png) Mexico (MX, 2000)
+![](https://i.imgur.com/j3KHTWg.png) Mexico (MX, 1000)
 
-![](https://i.imgur.com/G96Az8b.png) NATO (NATO, 2000)
+![](https://i.imgur.com/G96Az8b.png) NATO (NATO, 1000)
 
-![](https://i.imgur.com/XaOtdgj.png) New Zealand (NZ, 2000)
+![](https://i.imgur.com/XaOtdgj.png) New Zealand (NZ, 1000)
 
-![](https://i.imgur.com/Y3LWXVN.png) Romania (RO, 2000)
+![](https://i.imgur.com/Y3LWXVN.png) Romania (RO, 1000)
 
-![](https://i.imgur.com/RGgzCjw.png) Russian Federation (RU, 2000)
+![](https://i.imgur.com/RGgzCjw.png) Russian Federation (RU, 1000)
 
-![](https://i.imgur.com/2xSEvpL.png) Ukraine (UA, 2000)
+![](https://i.imgur.com/2xSEvpL.png) Ukraine (UA, 1000)
 
-![](https://i.imgur.com/nSJNUOl.png) United Kingdom (UK, 2000)
+![](https://i.imgur.com/nSJNUOl.png) United Kingdom (UK, 1000)
 
-![](https://i.imgur.com/eSFnN8D.png) United Nations (UNO, 2000)
+![](https://i.imgur.com/eSFnN8D.png) United Nations (UNO, 1000)
 
-![](https://i.imgur.com/7vKCP8Y.png) United States of America (US, 2000)
+![](https://i.imgur.com/7vKCP8Y.png) United States of America (US, 1000)
 
 # Not Currently Available for Purchase 
 
 ### Other Flags
 
-![](https://i.imgur.com/s9FwpWh.png) Andorra (AD, 2000) 
+![](https://i.imgur.com/s9FwpWh.png) Andorra (AD, 1000) 
 
-![](https://i.imgur.com/PhNDcGV.png) United Arab Emirates (AE, 2000)
+![](https://i.imgur.com/PhNDcGV.png) United Arab Emirates (AE, 1000)
 
-![](https://i.imgur.com/FOq7Yrk.png) Afghanistan (AF, 2000)
+![](https://i.imgur.com/FOq7Yrk.png) Afghanistan (AF, 1000)
 
-![](https://i.imgur.com/e5pv9Ws.png) Antigua and Barbuda (AG, 2000)
+![](https://i.imgur.com/e5pv9Ws.png) Antigua and Barbuda (AG, 1000)
 
-![](https://i.imgur.com/PXMKKIZ.png) Anguilla (AI, 2000)
+![](https://i.imgur.com/PXMKKIZ.png) Anguilla (AI, 1000)
 
-![](https://i.imgur.com/wngSezf.png) Albania (AL, 2000)
+![](https://i.imgur.com/wngSezf.png) Albania (AL, 1000)
 
-![](https://i.imgur.com/D4On7cd.png) Armenia (AM, 2000)
+![](https://i.imgur.com/D4On7cd.png) Armenia (AM, 1000)
 
-![](https://i.imgur.com/SKkVrqy.png) Netherlands Antilles (AN, 2000)
+![](https://i.imgur.com/SKkVrqy.png) Netherlands Antilles (AN, 1000)
 
-![](https://i.imgur.com/lnBFa5r.png) Angola (AO, 2000)
+![](https://i.imgur.com/lnBFa5r.png) Angola (AO, 1000)
 
-![](https://i.imgur.com/JoDydQR.png) Antarctica (AQ, 2000)
+![](https://i.imgur.com/JoDydQR.png) Antarctica (AQ, 1000)
 
-![](https://i.imgur.com/XjZkK3u.png) Argentina (AR, 2000)
+![](https://i.imgur.com/XjZkK3u.png) Argentina (AR, 1000)
 
-![](https://i.imgur.com/42TDbZ0.png) American Samoa (AS, 2000)
+![](https://i.imgur.com/42TDbZ0.png) American Samoa (AS, 1000)
 
-![](https://i.imgur.com/mwaddma.png) Austria (AT, 2000)
+![](https://i.imgur.com/mwaddma.png) Austria (AT, 1000)
 
-![](https://i.imgur.com/HOufVqP.png) Aruba (AW, 2000)
+![](https://i.imgur.com/HOufVqP.png) Aruba (AW, 1000)
 
-![](https://i.imgur.com/ZYHf2XI.png) Azerbaijan (AZ, 2000)
+![](https://i.imgur.com/ZYHf2XI.png) Azerbaijan (AZ, 1000)
 
-![](https://i.imgur.com/RLY5ZNk.png) Bosnia and Herzegovina (BA, 2000)
+![](https://i.imgur.com/RLY5ZNk.png) Bosnia and Herzegovina (BA, 1000)
 
-![](https://i.imgur.com/HuvfNDT.png) Barbados (BB, 2000)
+![](https://i.imgur.com/HuvfNDT.png) Barbados (BB, 1000)
 
-![](https://i.imgur.com/V1o4PmK.png) Bangladesh (BD, 2000)
+![](https://i.imgur.com/V1o4PmK.png) Bangladesh (BD, 1000)
 
-![](https://i.imgur.com/vyhCZnN.png) Burkina Faso (BF, 2000)
+![](https://i.imgur.com/vyhCZnN.png) Burkina Faso (BF, 1000)
 
-![](https://i.imgur.com/20RvU24.png) Bulgaria (BG, 2000)
+![](https://i.imgur.com/20RvU24.png) Bulgaria (BG, 1000)
 
-![](https://i.imgur.com/r4O05FB.png) Bahrain (BH, 2000)
+![](https://i.imgur.com/r4O05FB.png) Bahrain (BH, 1000)
 
-![](https://i.imgur.com/ynIgZIR.png) Burundi (BI, 2000)
+![](https://i.imgur.com/ynIgZIR.png) Burundi (BI, 1000)
 
-![](https://i.imgur.com/ImzRoBZ.png) Benin (BJ, 2000)
+![](https://i.imgur.com/ImzRoBZ.png) Benin (BJ, 1000)
 
-![](https://i.imgur.com/WXqIog8.png) Bermuda (BM, 2000)
+![](https://i.imgur.com/WXqIog8.png) Bermuda (BM, 1000)
 
-![](https://i.imgur.com/xzBq8xU.png) Brunei Darussalam (BN, 2000)
+![](https://i.imgur.com/xzBq8xU.png) Brunei Darussalam (BN, 1000)
 
-![](https://i.imgur.com/K6MYW8o.png) Bolivia (BO, 2000)
+![](https://i.imgur.com/K6MYW8o.png) Bolivia (BO, 1000)
 
-![](https://i.imgur.com/aNovORb.png) Bahamas (BS, 2000)
+![](https://i.imgur.com/aNovORb.png) Bahamas (BS, 1000)
 
-![](https://i.imgur.com/1sdxTax.png) Bhutan (BT, 2000)
+![](https://i.imgur.com/1sdxTax.png) Bhutan (BT, 1000)
 
-![](https://i.imgur.com/3VFj5y3.png) Botswana (BW, 2000)
+![](https://i.imgur.com/3VFj5y3.png) Botswana (BW, 1000)
 
-![](https://i.imgur.com/3p5zCrU.png) Belarus (BY, 2000)
+![](https://i.imgur.com/3p5zCrU.png) Belarus (BY, 1000)
 
-![](https://i.imgur.com/Qer6Nh5.png) Belize (BZ, 2000)
+![](https://i.imgur.com/Qer6Nh5.png) Belize (BZ, 1000)
 
-![](https://i.imgur.com/0Gq7GgN.png) Democratic Republic of the Congo (CD, 2000)
+![](https://i.imgur.com/0Gq7GgN.png) Democratic Republic of the Congo (CD, 1000)
 
-![](https://i.imgur.com/1fGVkA0.png) Central African Republic (CF, 2000)
+![](https://i.imgur.com/1fGVkA0.png) Central African Republic (CF, 1000)
 
-![](https://i.imgur.com/vBmcGTA.png) Republic of the Congo (CG, 2000)
+![](https://i.imgur.com/vBmcGTA.png) Republic of the Congo (CG, 1000)
 
-![](https://i.imgur.com/K24465O.png) Côte d'Ivoire (CI, 2000)
+![](https://i.imgur.com/K24465O.png) Côte d'Ivoire (CI, 1000)
 
-![](https://i.imgur.com/Yhro6jx.png) Cook Islands (CK, 2000)
+![](https://i.imgur.com/Yhro6jx.png) Cook Islands (CK, 1000)
 
-![](https://i.imgur.com/vUdeaHj.png) Chile (CL, 2000)
+![](https://i.imgur.com/vUdeaHj.png) Chile (CL, 1000)
 
-![](https://i.imgur.com/FeasB1Y.png) Cameroon (CM, 2000)
+![](https://i.imgur.com/FeasB1Y.png) Cameroon (CM, 1000)
 
-![](https://i.imgur.com/5e169fC.png) Colombia (CO, 2000)
+![](https://i.imgur.com/5e169fC.png) Colombia (CO, 1000)
 
-![](https://i.imgur.com/CEk7FkX.png) Costa Rica (CR, 2000)
+![](https://i.imgur.com/CEk7FkX.png) Costa Rica (CR, 1000)
 
-![](https://i.imgur.com/CEk7FkX.png) Cuba (CU, 2000)
+![](https://i.imgur.com/CEk7FkX.png) Cuba (CU, 1000)
 
-![](https://i.imgur.com/lzOBpNE.png) Cape Verde (CV, 2000)
+![](https://i.imgur.com/lzOBpNE.png) Cape Verde (CV, 1000)
 
-![](https://i.imgur.com/Jhm5Idb.png) Cyprus (CY, 2000)
+![](https://i.imgur.com/Jhm5Idb.png) Cyprus (CY, 1000)
 
-![](https://i.imgur.com/9T4hOoG.png) Czech Republic (CZ, 2000)
+![](https://i.imgur.com/9T4hOoG.png) Czech Republic (CZ, 1000)
 
-![](https://i.imgur.com/7nS86ge.png) Djibouti (DJ, 2000)
+![](https://i.imgur.com/7nS86ge.png) Djibouti (DJ, 1000)
 
-![](https://i.imgur.com/UZudDws.png) Denmark (DK, 2000)
+![](https://i.imgur.com/UZudDws.png) Denmark (DK, 1000)
 
-![](https://i.imgur.com/7wnYB9L.png) Dominica (DM, 2000)
+![](https://i.imgur.com/7wnYB9L.png) Dominica (DM, 1000)
 
-![](https://i.imgur.com/HLd18VZ.png) Dominican Republic (DO, 2000)
+![](https://i.imgur.com/HLd18VZ.png) Dominican Republic (DO, 1000)
 
-![](https://i.imgur.com/cU9dZ4H.png) Algeria (DZ, 2000)
+![](https://i.imgur.com/cU9dZ4H.png) Algeria (DZ, 1000)
 
-![](https://i.imgur.com/m9YHUEC.png) Ecuador (EC, 2000)
+![](https://i.imgur.com/m9YHUEC.png) Ecuador (EC, 1000)
 
-![](https://i.imgur.com/ykgaKRT.png) Estonia (EE, 2000)
+![](https://i.imgur.com/ykgaKRT.png) Estonia (EE, 1000)
 
-![](https://i.imgur.com/V5iJinN.png) Egypt (EG, 2000)
+![](https://i.imgur.com/V5iJinN.png) Egypt (EG, 1000)
 
-![](https://i.imgur.com/aLPzwVl.png) England (EN, 2000)
+![](https://i.imgur.com/aLPzwVl.png) England (EN, 1000)
 
-![](https://i.imgur.com/W83u8au.png) Eritrea (ER, 2000)
+![](https://i.imgur.com/W83u8au.png) Eritrea (ER, 1000)
 
-![](https://i.imgur.com/yOhQ4vN.png) Ethiopia (ET, 2000)
+![](https://i.imgur.com/yOhQ4vN.png) Ethiopia (ET, 1000)
 
-![](https://i.imgur.com/YJMrZrw.png) Finland (FI, 2000)
+![](https://i.imgur.com/YJMrZrw.png) Finland (FI, 1000)
 
-![](https://i.imgur.com/N0a51Zp.png) Fiji (FJ, 2000)
+![](https://i.imgur.com/N0a51Zp.png) Fiji (FJ, 1000)
 
-![](https://i.imgur.com/RAjJJ79.png) Federated States of Micronesia (FM, 2000)
+![](https://i.imgur.com/RAjJJ79.png) Federated States of Micronesia (FM, 1000)
 
-![](https://i.imgur.com/BIcEsTB.png) Faroe Islands (FO, 2000)
+![](https://i.imgur.com/BIcEsTB.png) Faroe Islands (FO, 1000)
 
-![](https://i.imgur.com/ro3r3sp.png) Gabon (GA, 2000)
+![](https://i.imgur.com/ro3r3sp.png) Gabon (GA, 1000)
 
-![](https://i.imgur.com/QH0VWHH.png) Grenada (GD, 2000)
+![](https://i.imgur.com/QH0VWHH.png) Grenada (GD, 1000)
 
-![](https://i.imgur.com/l9xDiHP.png) Georgia (GE, 2000)
+![](https://i.imgur.com/l9xDiHP.png) Georgia (GE, 1000)
 
-![](https://i.imgur.com/Tga1Jyf.png) Ghana (GH, 2000)
+![](https://i.imgur.com/Tga1Jyf.png) Ghana (GH, 1000)
 
-![](https://i.imgur.com/stwRWnX.png) Gibraltar (GI, 2000)
+![](https://i.imgur.com/stwRWnX.png) Gibraltar (GI, 1000)
 
-![](https://i.imgur.com/eYpk2wY.png) Gambia (GM, 2000)
+![](https://i.imgur.com/eYpk2wY.png) Gambia (GM, 1000)
 
-![](https://i.imgur.com/lIS2PlA.png) Guinea (GN, 2000)
+![](https://i.imgur.com/lIS2PlA.png) Guinea (GN, 1000)
 
-![](https://i.imgur.com/s9Cxcy3.png) Equatorial Guinea (GQ, 2000)
+![](https://i.imgur.com/s9Cxcy3.png) Equatorial Guinea (GQ, 1000)
 
-![](https://i.imgur.com/kSf2gOe.png) Greece (GR, 2000)
+![](https://i.imgur.com/kSf2gOe.png) Greece (GR, 1000)
 
-![](https://i.imgur.com/W9zWeUp.png) Guatemala (GT, 2000)
+![](https://i.imgur.com/W9zWeUp.png) Guatemala (GT, 1000)
 
-![](https://i.imgur.com/x4q1Ija.png) Guam (GU, 2000)
+![](https://i.imgur.com/x4q1Ija.png) Guam (GU, 1000)
 
-![](https://i.imgur.com/9ESxijx.png) Guinea-Bissau (GW, 2000)
+![](https://i.imgur.com/9ESxijx.png) Guinea-Bissau (GW, 1000)
 
-![](https://i.imgur.com/4D6UjDM.png) Guyana (GY, 2000)
+![](https://i.imgur.com/4D6UjDM.png) Guyana (GY, 1000)
 
-![](https://i.imgur.com/BAI9CyP.png) Hong Kong (HK, 2000)
+![](https://i.imgur.com/BAI9CyP.png) Hong Kong (HK, 1000)
 
-![](https://i.imgur.com/Bn1lw19.png) Honduras (HN, 2000)
+![](https://i.imgur.com/Bn1lw19.png) Honduras (HN, 1000)
 
-![](https://i.imgur.com/SeyKxMF.png) Croatia (HR, 2000)
+![](https://i.imgur.com/SeyKxMF.png) Croatia (HR, 1000)
 
-![](https://i.imgur.com/kQLug3H.png) Haiti (HT, 2000)
+![](https://i.imgur.com/kQLug3H.png) Haiti (HT, 1000)
 
-![](https://i.imgur.com/EHjoxOj.png) Hungary (HU, 2000)
+![](https://i.imgur.com/EHjoxOj.png) Hungary (HU, 1000)
 
-![](https://i.imgur.com/jr9k0jC.png) Indonesia (ID, 2000)
+![](https://i.imgur.com/jr9k0jC.png) Indonesia (ID, 1000)
 
-![](https://i.imgur.com/BmBnMTS.png) Ireland (IE, 2000)
+![](https://i.imgur.com/BmBnMTS.png) Ireland (IE, 1000)
 
-![](https://i.imgur.com/utR3iN5.png) Israel (IL, 2000)
+![](https://i.imgur.com/utR3iN5.png) Israel (IL, 1000)
 
-![](https://i.imgur.com/i3NPcP6.png) Iraq (IQ, 2000)
+![](https://i.imgur.com/i3NPcP6.png) Iraq (IQ, 1000)
 
-![](https://i.imgur.com/Bd62lXp.png) Iran (IR, 2000)
+![](https://i.imgur.com/Bd62lXp.png) Iran (IR, 1000)
 
-![](https://i.imgur.com/aIvoXa6.png) Iceland (IS, 2000)
+![](https://i.imgur.com/aIvoXa6.png) Iceland (IS, 1000)
 
-![](https://i.imgur.com/APyojkA.png) Italy (IT, 2000)
+![](https://i.imgur.com/APyojkA.png) Italy (IT, 1000)
 
-![](https://i.imgur.com/WQqbDus.png) Jersey (JE, 2000)
+![](https://i.imgur.com/WQqbDus.png) Jersey (JE, 1000)
 
-![](https://i.imgur.com/qsSF4pG.png) Jamaica (JM, 2000)
+![](https://i.imgur.com/qsSF4pG.png) Jamaica (JM, 1000)
 
-![](https://i.imgur.com/o4zAuGO.png) Jordan (JO, 2000)
+![](https://i.imgur.com/o4zAuGO.png) Jordan (JO, 1000)
 
-![](https://i.imgur.com/IfWmTjb.png) Kenya (KE, 2000)
+![](https://i.imgur.com/IfWmTjb.png) Kenya (KE, 1000)
 
-![](https://i.imgur.com/jFb9JSg.png) Kyrgyzstan (KG, 2000)
+![](https://i.imgur.com/jFb9JSg.png) Kyrgyzstan (KG, 1000)
 
-![](https://i.imgur.com/nnuYq5S.png) Cambodia (KH, 2000)
+![](https://i.imgur.com/nnuYq5S.png) Cambodia (KH, 1000)
 
-![](https://i.imgur.com/SZJLnWa.png) Kiribati (KI, 2000)
+![](https://i.imgur.com/SZJLnWa.png) Kiribati (KI, 1000)
 
-![](https://i.imgur.com/CBNZIjs.png) Comoros (KM, 2000)
+![](https://i.imgur.com/CBNZIjs.png) Comoros (KM, 1000)
 
-![](https://i.imgur.com/uiVBAse.png) Kuwait (KW, 2000)
+![](https://i.imgur.com/uiVBAse.png) Kuwait (KW, 1000)
 
-![](https://i.imgur.com/lLr5KCA.png) Cayman Islands (KY, 2000)
+![](https://i.imgur.com/lLr5KCA.png) Cayman Islands (KY, 1000)
 
-![](https://i.imgur.com/PEUSh4R.png) Kazakhstan (KZ, 2000)
+![](https://i.imgur.com/PEUSh4R.png) Kazakhstan (KZ, 1000)
 
-![](https://i.imgur.com/0j4YS3G.png) Laos (LA, 2000)
+![](https://i.imgur.com/0j4YS3G.png) Laos (LA, 1000)
 
-![](https://i.imgur.com/LGkN7qO.png) Lebanon (LB, 2000)
+![](https://i.imgur.com/LGkN7qO.png) Lebanon (LB, 1000)
 
-![](https://i.imgur.com/diV1jbm.png) Saint Lucia (LC, 2000)
+![](https://i.imgur.com/diV1jbm.png) Saint Lucia (LC, 1000)
 
-![](https://i.imgur.com/ef1jIxY.png) Liechtenstein (LI, 2000)
+![](https://i.imgur.com/ef1jIxY.png) Liechtenstein (LI, 1000)
 
-![](https://i.imgur.com/GvuWzmK.png) Sri Lanka (LK, 2000)
+![](https://i.imgur.com/GvuWzmK.png) Sri Lanka (LK, 1000)
 
-![](https://i.imgur.com/leMZ6Ca.png) Liberia (LR, 2000)
+![](https://i.imgur.com/leMZ6Ca.png) Liberia (LR, 1000)
 
-![](https://i.imgur.com/xf5f4Ul.png) Lesotho (LS, 2000)
+![](https://i.imgur.com/xf5f4Ul.png) Lesotho (LS, 1000)
 
-![](https://i.imgur.com/ynejZVZ.png) Lithuania (LT, 2000)
+![](https://i.imgur.com/ynejZVZ.png) Lithuania (LT, 1000)
 
-![](https://i.imgur.com/AFRWIwj.png) Luxembourg (LU, 2000)
+![](https://i.imgur.com/AFRWIwj.png) Luxembourg (LU, 1000)
 
-![](https://i.imgur.com/R1MaKwC.png) Latvia (LV, 2000)
+![](https://i.imgur.com/R1MaKwC.png) Latvia (LV, 1000)
 
-![](https://i.imgur.com/5ZGmqdL.png) Libya (LY, 2000)
+![](https://i.imgur.com/5ZGmqdL.png) Libya (LY, 1000)
 
-![](https://i.imgur.com/w0xJ0aa.png) Morocco (MA, 2000)
+![](https://i.imgur.com/w0xJ0aa.png) Morocco (MA, 1000)
 
-![](https://i.imgur.com/nq9lKsA.png) Monaco (MC, 2000)
+![](https://i.imgur.com/nq9lKsA.png) Monaco (MC, 1000)
 
-![](https://i.imgur.com/rsKk5gD.png) Moldova (MD, 2000)
+![](https://i.imgur.com/rsKk5gD.png) Moldova (MD, 1000)
 
-![](https://i.imgur.com/9uMfWdu.png) Madagascar (MG, 2000)
+![](https://i.imgur.com/9uMfWdu.png) Madagascar (MG, 1000)
 
-![](https://i.imgur.com/jbyrK5X.png) Marshall Islands (MH, 2000)
+![](https://i.imgur.com/jbyrK5X.png) Marshall Islands (MH, 1000)
 
-![](https://i.imgur.com/RE8STEf.png) Republic of Macedonia (MK, 2000)
+![](https://i.imgur.com/RE8STEf.png) Republic of Macedonia (MK, 1000)
 
-![](https://i.imgur.com/XP09j8Q.png) Mali (ML, 2000)
+![](https://i.imgur.com/XP09j8Q.png) Mali (ML, 1000)
 
-![](https://i.imgur.com/qRAQ8F6.png) Myanmar (MM, 2000)
+![](https://i.imgur.com/qRAQ8F6.png) Myanmar (MM, 1000)
 
-![](https://i.imgur.com/Vt3H70E.png) Mongolia (MN, 2000)
+![](https://i.imgur.com/Vt3H70E.png) Mongolia (MN, 1000)
 
-![](https://i.imgur.com/ORN1bCp.png) Macao (MO, 2000)
+![](https://i.imgur.com/ORN1bCp.png) Macao (MO, 1000)
 
-![](https://i.imgur.com/6bP7LxP.png) Mauritania (MR, 2000)
+![](https://i.imgur.com/6bP7LxP.png) Mauritania (MR, 1000)
 
-![](https://i.imgur.com/Oi9PXg4.png) Montserrat (MS, 2000)
+![](https://i.imgur.com/Oi9PXg4.png) Montserrat (MS, 1000)
 
-![](https://i.imgur.com/ThFNbfu.png) Malta (MT, 2000)
+![](https://i.imgur.com/ThFNbfu.png) Malta (MT, 1000)
 
-![](https://i.imgur.com/PzkXRON.png) Mauritius (MU, 2000)
+![](https://i.imgur.com/PzkXRON.png) Mauritius (MU, 1000)
 
-![](https://i.imgur.com/KGHD6ny.png) Maldives (MV, 2000)
+![](https://i.imgur.com/KGHD6ny.png) Maldives (MV, 1000)
 
-![](https://i.imgur.com/u54wQa9.png) Malawi (MW, 2000)
+![](https://i.imgur.com/u54wQa9.png) Malawi (MW, 1000)
 
-![](https://i.imgur.com/YsA8Uv2.png) Malaysia (MY, 2000)
+![](https://i.imgur.com/YsA8Uv2.png) Malaysia (MY, 1000)
 
-![](https://i.imgur.com/6fmRONJ.png) Mozambique (MZ, 2000)
+![](https://i.imgur.com/6fmRONJ.png) Mozambique (MZ, 1000)
 
-![](https://i.imgur.com/Vml8iRO.png) Namibia (NA, 2000)
+![](https://i.imgur.com/Vml8iRO.png) Namibia (NA, 1000)
 
-![](https://i.imgur.com/GquVGba.png) Niger (NE, 2000)
+![](https://i.imgur.com/GquVGba.png) Niger (NE, 1000)
 
-![](https://i.imgur.com/Lf6kXWn.png) Nigeria (NG, 2000)
+![](https://i.imgur.com/Lf6kXWn.png) Nigeria (NG, 1000)
 
-![](https://i.imgur.com/BWDINj0.png) Nicaragua (NI, 2000)
+![](https://i.imgur.com/BWDINj0.png) Nicaragua (NI, 1000)
 
-![](https://i.imgur.com/93Kt57B.png) Netherlands (NL, 2000)
+![](https://i.imgur.com/93Kt57B.png) Netherlands (NL, 1000)
 
-![](https://i.imgur.com/B3xS0Hu.png) Norway (NO, 2000)
+![](https://i.imgur.com/B3xS0Hu.png) Norway (NO, 1000)
 
-![](https://i.imgur.com/NAdVg8Q.png) Nepal (NP, 2000)
+![](https://i.imgur.com/NAdVg8Q.png) Nepal (NP, 1000)
 
-![](https://i.imgur.com/dkTUfax.png) Nauru (NR, 2000)
+![](https://i.imgur.com/dkTUfax.png) Nauru (NR, 1000)
 
-![](https://i.imgur.com/t0R0c9d.png) Saint Kitts and Nevis (NV, 2000)
+![](https://i.imgur.com/t0R0c9d.png) Saint Kitts and Nevis (NV, 1000)
 
-![](https://i.imgur.com/tJY8035.png) Oman (OM, 2000)
+![](https://i.imgur.com/tJY8035.png) Oman (OM, 1000)
 
-![](https://i.imgur.com/jeWRhLC.png) OPEC (OPEC, 2000)
+![](https://i.imgur.com/jeWRhLC.png) OPEC (OPEC, 1000)
 
-![](https://i.imgur.com/9swcaHO.png) Panama (PA, 2000)
+![](https://i.imgur.com/9swcaHO.png) Panama (PA, 1000)
 
-![](https://i.imgur.com/M5vMD8v.png) Peru (PE, 2000)
+![](https://i.imgur.com/M5vMD8v.png) Peru (PE, 1000)
 
-![](https://i.imgur.com/OpQ9EMP.png) Papua New Guinea (PG, 2000)
+![](https://i.imgur.com/OpQ9EMP.png) Papua New Guinea (PG, 1000)
 
-![](https://i.imgur.com/IKzeEPD.png) Philippines (PH, 2000)
+![](https://i.imgur.com/IKzeEPD.png) Philippines (PH, 1000)
 
-![](https://i.imgur.com/IlCoHSJ.png) Pakistan (PK, 2000)
+![](https://i.imgur.com/IlCoHSJ.png) Pakistan (PK, 1000)
 
-![](https://i.imgur.com/CctZh1Z.png) Poland (PL, 2000)
+![](https://i.imgur.com/CctZh1Z.png) Poland (PL, 1000)
 
-![](https://i.imgur.com/srBrXZI.png) Puerto Rico (PR, 2000)
+![](https://i.imgur.com/srBrXZI.png) Puerto Rico (PR, 1000)
 
-![](https://i.imgur.com/yKWx4gu.png) Portugal (PT, 2000)
+![](https://i.imgur.com/yKWx4gu.png) Portugal (PT, 1000)
 
-![](https://i.imgur.com/tALQj4w.png) Palau (PW, 2000)
+![](https://i.imgur.com/tALQj4w.png) Palau (PW, 1000)
 
-![](https://i.imgur.com/TDrdIEy.png) Paraguay (PY, 2000)
+![](https://i.imgur.com/TDrdIEy.png) Paraguay (PY, 1000)
 
-![](https://i.imgur.com/3pJxhBQ.png) Qatar (QA, 2000)
+![](https://i.imgur.com/3pJxhBQ.png) Qatar (QA, 1000)
 
-![](https://i.imgur.com/Mo0sDeo.png) Serbia (RS, 2000)
+![](https://i.imgur.com/Mo0sDeo.png) Serbia (RS, 1000)
 
-![](https://i.imgur.com/Fiymw4Z.png) Rwanda (RW, 2000)
+![](https://i.imgur.com/Fiymw4Z.png) Rwanda (RW, 1000)
 
-![](https://i.imgur.com/CBUuRi5.png) Saudi Arabia (SA, 2000)
+![](https://i.imgur.com/CBUuRi5.png) Saudi Arabia (SA, 1000)
 
-![](https://i.imgur.com/mn8JrDu.png) Solomon Islands (SB, 2000)
+![](https://i.imgur.com/mn8JrDu.png) Solomon Islands (SB, 1000)
 
-![](https://i.imgur.com/3zjJ6ZF.png) Seychelles (SC, 2000)
+![](https://i.imgur.com/3zjJ6ZF.png) Seychelles (SC, 1000)
 
-![](https://i.imgur.com/hM2EKL8.png) Sudan (SD, 2000)
+![](https://i.imgur.com/hM2EKL8.png) Sudan (SD, 1000)
 
-![](https://i.imgur.com/tANG4tz.png) Sweden (SE, 2000)
+![](https://i.imgur.com/tANG4tz.png) Sweden (SE, 1000)
 
-![](https://i.imgur.com/cdDyqHB.png) Scotland (SF, 2000)
+![](https://i.imgur.com/cdDyqHB.png) Scotland (SF, 1000)
 
-![](https://i.imgur.com/lbzDFam.png) Singapore (SG, 2000)
+![](https://i.imgur.com/lbzDFam.png) Singapore (SG, 1000)
 
-![](https://i.imgur.com/fOFQedy.png) Slovenia (SI, 2000)
+![](https://i.imgur.com/fOFQedy.png) Slovenia (SI, 1000)
 
-![](https://i.imgur.com/JQZcykr.png) Slovakia (SK, 2000)
+![](https://i.imgur.com/JQZcykr.png) Slovakia (SK, 1000)
 
-![](https://i.imgur.com/7Ddb7NM.png) Sierra Leone (SL, 2000)
+![](https://i.imgur.com/7Ddb7NM.png) Sierra Leone (SL, 1000)
 
-![](https://i.imgur.com/y3saCZV.png) San Marino (SM, 2000)
+![](https://i.imgur.com/y3saCZV.png) San Marino (SM, 1000)
 
-![](https://i.imgur.com/s1dCigO.png) Senegal (SN, 2000)
+![](https://i.imgur.com/s1dCigO.png) Senegal (SN, 1000)
 
-![](https://i.imgur.com/x5dYKdw.png) Suriname (SR, 2000)
+![](https://i.imgur.com/x5dYKdw.png) Suriname (SR, 1000)
 
-![](https://i.imgur.com/F75hegP.png) Sao Tome and Principe (ST, 2000)
+![](https://i.imgur.com/F75hegP.png) Sao Tome and Principe (ST, 1000)
 
-![](https://i.imgur.com/0r2yNYi.png) El Salvador (SV, 2000)
+![](https://i.imgur.com/0r2yNYi.png) El Salvador (SV, 1000)
 
-![](https://i.imgur.com/lvtSZxv.png) Syrian Arab Republic (SY, 2000)
+![](https://i.imgur.com/lvtSZxv.png) Syrian Arab Republic (SY, 1000)
 
-![](https://i.imgur.com/fDRXDSM.png) Swaziland (SZ, 2000)
+![](https://i.imgur.com/fDRXDSM.png) Swaziland (SZ, 1000)
 
-![](https://i.imgur.com/pXZkAy1.png) French Polynesia (TA, 2000)
+![](https://i.imgur.com/pXZkAy1.png) French Polynesia (TA, 1000)
 
-![](https://i.imgur.com/Tpz7AyB.png) Turks and Caicos Islands (TC, 2000)
+![](https://i.imgur.com/Tpz7AyB.png) Turks and Caicos Islands (TC, 1000)
 
-![](https://i.imgur.com/Nw9su0A.png) Chad (TD, 2000)
+![](https://i.imgur.com/Nw9su0A.png) Chad (TD, 1000)
 
-![](https://i.imgur.com/zt8lIgN.png) Togo (TG, 2000)
+![](https://i.imgur.com/zt8lIgN.png) Togo (TG, 1000)
 
-![](https://i.imgur.com/vN9BzSc.png) Thailand (TH, 2000)
+![](https://i.imgur.com/vN9BzSc.png) Thailand (TH, 1000)
 
-![](https://i.imgur.com/6f7qb7c.png) Tajikistan (TJ, 2000)
+![](https://i.imgur.com/6f7qb7c.png) Tajikistan (TJ, 1000)
 
-![](https://i.imgur.com/h3YIsMh.png) Turkmenistan (TM, 2000)
+![](https://i.imgur.com/h3YIsMh.png) Turkmenistan (TM, 1000)
 
-![](https://i.imgur.com/qxw3dsq.png) Tunisia (TN, 2000)
+![](https://i.imgur.com/qxw3dsq.png) Tunisia (TN, 1000)
 
-![](https://i.imgur.com/WumYZwo.png) Tonga (TO, 2000)
+![](https://i.imgur.com/WumYZwo.png) Tonga (TO, 1000)
 
-![](https://i.imgur.com/9r94BPD.png) Timor-Leste (TP, 2000)
+![](https://i.imgur.com/9r94BPD.png) Timor-Leste (TP, 1000)
 
-![](https://i.imgur.com/L85aOBN.png) Turkey (TR, 2000)
+![](https://i.imgur.com/L85aOBN.png) Turkey (TR, 1000)
 
-![](https://i.imgur.com/irx69mT.png) Trinidad and Tobago (TT, 2000)
+![](https://i.imgur.com/irx69mT.png) Trinidad and Tobago (TT, 1000)
 
-![](https://i.imgur.com/RpNg8Sa.png) Tuvalu (TV, 2000)
+![](https://i.imgur.com/RpNg8Sa.png) Tuvalu (TV, 1000)
 
-![](https://i.imgur.com/Tpz7AyB.png) Taiwan (TW, 2000)
+![](https://i.imgur.com/Tpz7AyB.png) Taiwan (TW, 1000)
 
-![](https://i.imgur.com/Cf1kuw4.png) Tanzania (TZ, 2000)
+![](https://i.imgur.com/Cf1kuw4.png) Tanzania (TZ, 1000)
 
-![](https://i.imgur.com/iOKEkp0.png) Uganda (UG, 2000)
+![](https://i.imgur.com/iOKEkp0.png) Uganda (UG, 1000)
 
-![](https://i.imgur.com/KES3KmC.png) Uruguay (UY, 2000)
+![](https://i.imgur.com/KES3KmC.png) Uruguay (UY, 1000)
 
-![](https://i.imgur.com/Wh77A96.png) Uzbekistan (UZ, 2000)
+![](https://i.imgur.com/Wh77A96.png) Uzbekistan (UZ, 1000)
 
-![](https://i.imgur.com/JqYzTv6.png) Saint Vincent and Grenadines (VC, 2000)
+![](https://i.imgur.com/JqYzTv6.png) Saint Vincent and Grenadines (VC, 1000)
 
-![](https://i.imgur.com/EwySV3P.png) Venezuela (VE, 2000)
+![](https://i.imgur.com/EwySV3P.png) Venezuela (VE, 1000)
 
-![](https://i.imgur.com/xkioajJ.png) British Virgin Islands (VG, 2000)
+![](https://i.imgur.com/xkioajJ.png) British Virgin Islands (VG, 1000)
 
-![](https://i.imgur.com/gzKjbz7.png) Virgin Islands (VI, 2000)
+![](https://i.imgur.com/gzKjbz7.png) Virgin Islands (VI, 1000)
 
-![](https://i.imgur.com/xVH9zih.png) Viet Nam (VN, 2000)
+![](https://i.imgur.com/xVH9zih.png) Viet Nam (VN, 1000)
 
-![](https://i.imgur.com/934VWBd.png) Samoa (WA, 2000)
+![](https://i.imgur.com/934VWBd.png) Samoa (WA, 1000)
 
-![](https://i.imgur.com/2zAYuFk.png) Wales (WL, 2000)
+![](https://i.imgur.com/2zAYuFk.png) Wales (WL, 1000)
 
-![](https://i.imgur.com/4wFUUBy.png) Yemen (YE, 2000)
+![](https://i.imgur.com/4wFUUBy.png) Yemen (YE, 1000)
 
-![](https://i.imgur.com/ckkGMVW.png) South Africa (ZA, 2000)
+![](https://i.imgur.com/ckkGMVW.png) South Africa (ZA, 1000)
 
-![](https://i.imgur.com/YA87rgQ.png) Zambia (ZM, 2000)
+![](https://i.imgur.com/YA87rgQ.png) Zambia (ZM, 1000)
 
-![](https://i.imgur.com/kI5R85X.png) Zimbabwe (ZW, 2000)
+![](https://i.imgur.com/kI5R85X.png) Zimbabwe (ZW, 1000)
 
 ### Removed Badges
 
