@@ -223,17 +223,17 @@
 
 ![](https://i.imgur.com/AubMPmG.png) Gold Star (star_gold_zav, 5000)
 
-![](https://i.imgur.com/0coDMgF.png) Steam Commander (steam_Commander, 50,000)
+![](https://i.imgur.com/0coDMgF.png) Steam Commander (steam_Commander, 16,000)
 
-![](https://i.imgur.com/nFFfen9.png) Steam Rookie (steam_Rookie, 10,000)
+![](https://i.imgur.com/nFFfen9.png) Steam Rookie (steam_Rookie, 4000)
 
-![](https://i.imgur.com/mwBhEtX.png) Steam Sanji Survivor (steam_Sanji Survivor, 100,000)
+![](https://i.imgur.com/mwBhEtX.png) Steam Sanji Survivor (steam_Sanji Survivor, 32,000)
 
-![](https://i.imgur.com/NFPlRCU.png) Steam Special Ops (steam_Special Ops, 200,000)
+![](https://i.imgur.com/NFPlRCU.png) Steam Special Ops (steam_Special Ops, 64,000)
 
-![](https://i.imgur.com/NCKQEY5.png) Steam Squad Leader (steam_Squad Leader, 50,000)
+![](https://i.imgur.com/NCKQEY5.png) Steam Squad Leader (steam_Squad Leader, 16,000)
 
-![](https://i.imgur.com/z2F2YTh.png) Steam Veteran (steam_Veteran, 10,000)
+![](https://i.imgur.com/z2F2YTh.png) Steam Veteran (steam_Veteran, 8000)
 
 ![](https://i.imgur.com/Y2yMl56.png) Sword (swordrank1, 5000)
 
