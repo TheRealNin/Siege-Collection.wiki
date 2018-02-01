@@ -49,7 +49,7 @@
 
 ![](https://i.imgur.com/7B8zRST.png) Delux (delux, 2000)
 
-![](https://i.imgur.com/t7gRFGT.png) Ugandan Knuckles (de_wae, 5000)
+![](https://i.imgur.com/t7gRFGT.png) Do u no de wae? (de_wae, 2000)
 
 ![](https://i.imgur.com/8QV42Uk.png) Blue Diamond (dmd_blue, 5000)
 
