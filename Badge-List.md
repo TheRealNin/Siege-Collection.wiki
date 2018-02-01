@@ -223,7 +223,7 @@
 
 ![](https://i.imgur.com/y324okJ.png) Troll (troll, 2000)
 
-![](https://i.imgur.com/VBq0WXM.png) Trump (trump, 10,000)
+![](https://i.imgur.com/VBq0WXM.png) The God Emperor (trump, 10,000)
 
 ![](https://i.imgur.com/Td417bm.png) Tux (tux, 5000)
 
