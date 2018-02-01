@@ -51,30 +51,6 @@
 
 ![](https://i.imgur.com/t7gRFGT.png) Do u no de wae? (de_wae, 2000)
 
-![](https://i.imgur.com/8QV42Uk.png) Blue Diamond (dmd_blue, 5000)
-
-![](https://i.imgur.com/xBQSfeW.png) Diamond (dmd_diamond, 5000)
-
-![](https://i.imgur.com/tL6lQPp.png) Gold Diamond (dmd_gold, 5000)
-
-![](https://i.imgur.com/zDap0So.png) Green Diamond (dmd_green, 5000)
-
-![](https://i.imgur.com/xPJvoC0.png) Neon Blue Diamond (dmd_neonblue, 5000)
-
-![](https://i.imgur.com/EcWfHKg.png) Neon Green Diamond (dmd_neongreen, 5000)
-
-![](https://i.imgur.com/RO5tUlD.png) Neon Red Diamond (dmd_neonred, 5000)
-
-![](https://i.imgur.com/MOxAEfe.png) Orange Diamond (dmd_orange, 5000)
-
-![](https://i.imgur.com/236uh7b.png) Pink Diamond (dmd_pink, 5000)
-
-![](https://i.imgur.com/ADNGVf1.png) Purple Diamond (dmd_purple, 5000)
-
-![](https://i.imgur.com/xwwiWuF.png) Red Diamond (dmd_red, 5000)
-
-![](https://i.imgur.com/Ys0f6a2.png) Silver Diamond (dmd_silver, 5000)
-
 ![](https://i.imgur.com/DqleWg9.png) Doge2 (doge2, 2000)
 
 ![](https://i.imgur.com/BLyQxi7.png) Doge3 (doge3, 2000)
@@ -891,3 +867,27 @@
 ![](https://i.imgur.com/ZuAo44D.png) Dark Jack o' Lantern (pumpkin2, 5000)
 
 ![](https://i.imgur.com/ywVDCZO.png) Skull and Crossed Guns (skull2gun, 5000)
+
+![](https://i.imgur.com/8QV42Uk.png) Blue Diamond (dmd_blue, 5000)
+
+![](https://i.imgur.com/xBQSfeW.png) Diamond (dmd_diamond, 5000)
+
+![](https://i.imgur.com/tL6lQPp.png) Gold Diamond (dmd_gold, 5000)
+
+![](https://i.imgur.com/zDap0So.png) Green Diamond (dmd_green, 5000)
+
+![](https://i.imgur.com/xPJvoC0.png) Neon Blue Diamond (dmd_neonblue, 5000)
+
+![](https://i.imgur.com/EcWfHKg.png) Neon Green Diamond (dmd_neongreen, 5000)
+
+![](https://i.imgur.com/RO5tUlD.png) Neon Red Diamond (dmd_neonred, 5000)
+
+![](https://i.imgur.com/MOxAEfe.png) Orange Diamond (dmd_orange, 5000)
+
+![](https://i.imgur.com/236uh7b.png) Pink Diamond (dmd_pink, 5000)
+
+![](https://i.imgur.com/ADNGVf1.png) Purple Diamond (dmd_purple, 5000)
+
+![](https://i.imgur.com/xwwiWuF.png) Red Diamond (dmd_red, 5000)
+
+![](https://i.imgur.com/Ys0f6a2.png) Silver Diamond (dmd_silver, 5000)
