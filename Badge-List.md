@@ -259,7 +259,7 @@
 
 ![](https://i.imgur.com/86EOqSd.png) Wario (wario, 2000)
 
-![](https://i.imgur.com/UB7tR8C.png) Weed (weed, weed1, weed2, weed3, weed4, weed5, weed6, weed7, weed8, weed9; 2000, 4000, 6000, 8000, 10,000, 12,000, 14,000, 16,000, 18,000, 20,000)
+![](https://i.imgur.com/UB7tR8C.png) Weed (weed, weed1, weed2, weed3, weed4, weed5, weed6, weed7, weed8, weed9; 1000, 2000, 5000, 9000, 14,000, 20,000, 27,000, 35,000, 44,000, 54,000)
 
 ![](https://i.imgur.com/EkeYsWu.png) Welder (welder, 5000)
 
