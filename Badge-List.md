@@ -288,6 +288,8 @@
 
 ![](https://i.imgur.com/RGgzCjw.png) Russian Federation (RU, 1000)
 
+![](https://i.imgur.com/lbzDFam.png) Singapore (SG, 1000)
+
 ![](https://i.imgur.com/2xSEvpL.png) Ukraine (UA, 1000)
 
 ![](https://i.imgur.com/nSJNUOl.png) United Kingdom (UK, 1000)
@@ -607,8 +609,6 @@
 ![](https://i.imgur.com/tANG4tz.png) Sweden (SE, 1000)
 
 ![](https://i.imgur.com/cdDyqHB.png) Scotland (SF, 1000)
-
-![](https://i.imgur.com/lbzDFam.png) Singapore (SG, 1000)
 
 ![](https://i.imgur.com/fOFQedy.png) Slovenia (SI, 1000)
 
