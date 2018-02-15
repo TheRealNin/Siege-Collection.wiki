@@ -147,7 +147,7 @@
 
 ![](https://i.imgur.com/qI3pQYy.png) NS Icon (ns_icon, 5000)
 
-![](https://i.imgur.com/Wa4tpZC.png) Nuke (nuke, 5000)
+![](https://i.imgur.com/Wa4tpZC.png) Nuke (nuke, 2000)
 
 ![](https://i.imgur.com/MVUmEMZ.png) Nyan Cat (nyancat, 2000)
 
